@@ -2,7 +2,7 @@
 # Stanislav Mitra <mitrastanislav@gmail.com>, 2025.
 # Lubos Kocman <lubos.kocman@suse.com>, 2025.
 msgid ""
-msgstr "Project-Id-Version: openSUSE Quiz\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: 2026-11-24 16:13+0000\nLast-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\nLanguage-Team: Slovak <https://l10n.opensuse.org/projects/quiz/quiz/sk/>\nLanguage: sk\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\nX-Generator: Weblate 2026.11.2\n"
+msgstr "Project-Id-Version: openSUSE Quiz\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: 2026-11-29 17:13+0000\nLast-Translator: Ferdinand Galko <galko.ferdinand@gmail.com>\nLanguage-Team: Slovak <https://l10n.opensuse.org/projects/quiz/quiz/sk/>\nLanguage: sk\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\nX-Generator: Weblate 2026.11.2\n"
 
 msgid "openSUSE Arm"
 msgstr "openSUSE Arm"
@@ -3435,94 +3435,94 @@ msgid "You can't, Leap is standard only"
 msgstr "To nejde, Leap je iba v štandardnej verzii"
 
 msgid "What's special about the 16.1 parties?"
-msgstr ""
+msgstr "Čím sú oslavy verzie 16.1 výnimočné?"
 
 msgid "Most release parties ever"
-msgstr ""
+msgstr "Najviac osláv vydania v histórii"
 
 msgid "There are none"
-msgstr ""
+msgstr "Žiadne nie sú"
 
 msgid "They happen only on IRC"
-msgstr ""
+msgstr "Dejú sa iba na IRC"
 
 msgid "Entry requires a fresh zypper dup"
-msgstr ""
+msgstr "Vstup vyžaduje čerstvý zypper dup"
 
 msgid "How could you join a party on Sat, Nov 7th from home?"
-msgstr ""
+msgstr "Ako by ste sa mohli v sobotu 7. novembra zúčastniť oslavy z domu?"
 
 msgid "At the virtual release party, online"
-msgstr ""
+msgstr "Na virtuálnej oslave vydania, online"
 
 msgid "By sending a fax to the openSUSE Board"
-msgstr ""
+msgstr "Zaslaním faxu openSUSE Board"
 
 msgid "By filing a 'party' bug"
-msgstr ""
+msgstr "Podaním hlásenia o chybe 'party'"
 
 msgid "You couldn't, parties are only in person"
-msgstr ""
+msgstr "To by nešlo, oslavy prebiehajú iba za osobnej účasti"
 
 msgid "When do the Wed, Nov 11th SUSE office parties start?"
-msgstr ""
+msgstr "Kedy začínajú firemné oslavy SUSE v stredu 11. novembra?"
 
 msgid "Prague at 18:30, Nuremberg at 16:00"
-msgstr ""
+msgstr "Praha o 18:30, Norimberg o 16:00"
 
 msgid "Prague at 16:00, Nuremberg at 18:30"
-msgstr ""
+msgstr "Praha o 16:00, Norimberg o 18:30"
 
 msgid "Both at 16:01, after the build"
-msgstr ""
+msgstr "Obe o 16:01, po zostavení"
 
 msgid "Both at midnight UTC"
-msgstr ""
+msgstr "Obe o polnoci podľa UTC"
 
 msgid "Which Czech sites advertised the parties?"
-msgstr ""
+msgstr "Ktoré české stránky propagovali tieto oslavy?"
 
 msgid "root.cz, abclinuxu.cz, linuxexpres.cz"
-msgstr ""
+msgstr "root.cz, abclinuxu.cz, linuxexpres.cz"
 
 msgid "idnes.cz, lide.cz, emimino.cz"
-msgstr ""
+msgstr "idnes.cz, lide.cz, emimino.cz"
 
 msgid "Only emimino.cz, in the baby forum"
-msgstr ""
+msgstr "Iba na emimino.cz, vo fóre o bábätkách"
 
 msgid "Only lide.cz, in the dating chat"
-msgstr ""
+msgstr "Len na lide.cz, v zoznamovacej diskusii"
 
 msgid "Besides Czechia and Germany, where are parties Nov 7th–14th?"
-msgstr ""
+msgstr "Okrem Česka a Nemecka, kde sú oslavy 7. – 14. novembra?"
 
 msgid "Where can you find all parties and public events?"
-msgstr ""
+msgstr "Kde nájdete všetky oslavy a verejné podujatia?"
 
 msgid "calendar.opensuse.org"
-msgstr ""
+msgstr "calendar.opensuse.org"
 
 msgid "On a flyer in the SUSE office kitchen"
-msgstr ""
+msgstr "Na letáku v kuchynke kancelárie SUSE"
 
 msgid "Nowhere, ask on IRC and hope"
-msgstr ""
+msgstr "Nikde, spýtajte sa na IRC a dúfajte"
 
 msgid "In the zypper changelog"
-msgstr ""
+msgstr "V zozname zmien zypper"
 
 msgid "Indonesia and India, thanks to active communities"
-msgstr ""
+msgstr "Indonézia a India, vďaka aktívnym komunitám"
 
 msgid "Antarctica and Atlantis, thanks to penguin users"
-msgstr ""
+msgstr "Antarktída a Atlantída, vďaka tučniakovým používateľom"
 
 msgid "Vatican City and Monaco, by royal decree"
-msgstr ""
+msgstr "Vatikán a Monako, na základe kráľovského výnosu"
 
 msgid "Nowhere else, no other communities exist"
-msgstr ""
+msgstr "Nikde inde, neexistujú žiadne iné komunity"
 
 #~ msgid "Bsides English, which languages does it support?"
 #~ msgstr "Okrem angličtiny, aké ďalšie jazyky podporuje?"
