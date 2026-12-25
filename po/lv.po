@@ -3,3524 +3,3524 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\nLast-Translator: Automatically generated\nLanguage-Team: none\nLanguage: lv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: 2026-12-25 19:32+0000\nLast-Translator: Rihards Priedītis <rprieditis@gmail.com>\nLanguage-Team: Latvian <https://l10n.opensuse.org/projects/quiz/quiz/lv/>\nLanguage: lv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\nX-Generator: Weblate 2026.12.2\n"
 
 msgid "openSUSE Arm"
-msgstr ""
+msgstr "openSUSE Arm"
 
 msgid "Hardware Enablement journey on Arm."
-msgstr ""
+msgstr "Aparatūras iespējošanas ceļojums Arm pasaulē."
 
 msgid "What is Arm, in the context of computing?"
-msgstr ""
+msgstr "Kas ir Arm datortehnikā?"
 
 msgid "A family of energy-efficient CPU architectures widely used in mobile devices, embedded systems, and servers"
-msgstr ""
+msgstr "Energoefektīvu CPU arhitektūru saime, ko plaši izmanto mobilajās ierīcēs, iegultajās sistēmās un serveros"
 
 msgid "A robotic limb that compiles your code"
-msgstr ""
+msgstr "Robotiska roka, kas kompilē jūsu kodu"
 
 msgid "A special SUSE department for arm wrestling kernel bugs"
-msgstr ""
+msgstr "Īpaša SUSE nodaļa, kas laužas rokās ar kodola kļūdām"
 
 msgid "A new kind of filesystem invented by Geeko"
-msgstr ""
+msgstr "Jauna veida datņu sistēma, ko izgudrojis Geeko"
 
 msgid "What is the Raspberry Pi 5?"
-msgstr ""
+msgstr "Kas ir Raspberry Pi 5?"
 
 msgid "A credit-card-sized computer using Arm architecture"
-msgstr ""
+msgstr "Kredītkartes izmēra dators ar Arm arhitektūru"
 
 msgid "An affordable and energy-efficient little desktop — perfect for kids to browse the web, watch YouTube, learn coding, or play light games"
-msgstr ""
+msgstr "Lēts un energoefektīvs mazs galddators – lieliski der bērniem, lai pārlūkotu tīmekli, skatītos YouTube, mācītos programmēt vai spēlētu vieglas spēles"
 
 msgid "A tiny but capable server for running a home NAS, Home Assistant, Nextcloud, or even a local openSUSE mirror"
-msgstr ""
+msgstr "Mazs, bet spējīgs serveris mājas NAS, Home Assistant, Nextcloud vai pat vietējam openSUSE spogulim"
 
 msgid "All of the above"
-msgstr ""
+msgstr "Viss iepriekš minētais"
 
 msgid "What is the correct spelling of the CPU architecture supported by openSUSE on Raspberry Pi 5?"
-msgstr ""
+msgstr "Kā pareizi rakstīt tās CPU arhitektūras nosaukumu, ko openSUSE atbalsta datorā Raspberry Pi 5?"
 
 msgid "arm"
-msgstr ""
+msgstr "arm"
 
 msgid "Arm"
-msgstr ""
+msgstr "Arm"
 
 msgid "ARM!"
-msgstr ""
+msgstr "ARM!"
 
 msgid "Armmm… not sure"
-msgstr ""
+msgstr "Armmm… nezinu"
 
 msgid "Who is behind Raspberry PI5 u-boot support in upstream Linux kernel?"
-msgstr ""
+msgstr "Kas nodrošina Raspberry PI5 u-boot atbalstu augšteces Linux kodolā?"
 
 msgid "Ivan Ivanov and Matthias Brugger from SUSE HW Enablement team."
-msgstr ""
+msgstr "Ivan Ivanov un Matthias Brugger no SUSE aparatūras iespējošanas komandas."
 
 msgid "Linus Torvalds"
 msgstr ""
 
 msgid "Richard Stallman"
-msgstr ""
+msgstr "Richard Stallman"
 
 msgid "Eric S. Raymond "
-msgstr ""
+msgstr "Eric S. Raymond "
 
 msgid "Which openSUSE editions offer specialized Raspberry Pi images?"
-msgstr ""
+msgstr "Kuriem openSUSE izdevumiem ir īpaši Raspberry Pi tēli?"
 
 msgid "Leap, Leap Micro, Tumbleweed, and MicroOS"
-msgstr ""
+msgstr "Leap, Leap Micro, Tumbleweed un MicroOS"
 
 msgid "Only Tumbleweed, because it never stops rolling"
-msgstr ""
+msgstr "Tikai Tumbleweed, jo tas nekad nebeidz velties"
 
 msgid "Just Leap 42.3 because it’s eternal"
-msgstr ""
+msgstr "Tikai Leap 42.3, jo tas ir mūžīgs"
 
 msgid "Only MicroOS, everything else melted"
-msgstr ""
+msgstr "Tikai MicroOS, viss pārējais izkusa"
 
 msgid "What is the preferred image format for openSUSE on Raspberry Pi?"
-msgstr ""
+msgstr "Kāds ir ieteicamais openSUSE tēla formāts datoram Raspberry Pi?"
 
 msgid "Raw disk image (.raw.xz)"
-msgstr ""
+msgstr "Neapstrādāts diska tēls (.raw.xz)"
 
 msgid ".exe installer"
-msgstr ""
+msgstr ".exe instalētājs"
 
 msgid ".iso DVD image with manual soldering required"
-msgstr ""
+msgstr ".iso DVD tēls, kas obligāti jāpielodē ar rokām"
 
 msgid ".tar.gz full of dreams"
-msgstr ""
+msgstr ".tar.gz, pilns ar sapņiem"
 
 msgid "openSUSE can run on mobile phones too! What installation images are available for the PinePhone?"
-msgstr ""
+msgstr "openSUSE darbojas arī mobilajos tālruņos! Kādi instalēšanas tēli pieejami tālrunim PinePhone?"
 
 msgid "Tumbleweed with Phosh (for Purism fans) and Tumbleweed with Plasma Mobile (for KDE lovers)"
-msgstr ""
+msgstr "Tumbleweed ar Phosh (Purism cienītājiem) un Tumbleweed ar Plasma Mobile (KDE mīļotājiem)"
 
 msgid "Leap Micro with GNOME Shell for refrigerators"
-msgstr ""
+msgstr "Leap Micro ar GNOME Shell ledusskapjiem"
 
 msgid "Tumbleweed LXQt Edition for rotary phones"
-msgstr ""
+msgstr "Tumbleweed LXQt izdevums disku tālruņiem"
 
 msgid "MicroOS Text Edition with Morse input mode"
-msgstr ""
+msgstr "MicroOS teksta izdevums ar Morzes ievades režīmu"
 
 msgid "Where can you find openSUSE images for Arm devices such as Raspberry Pi, PinePhone, or Pinebook?"
-msgstr ""
+msgstr "Kur atrast openSUSE tēlus Arm ierīcēm, piemēram, Raspberry Pi, PinePhone vai Pinebook?"
 
 msgid "get.opensuse.org – the friendly starting point for most used openSUSE images"
-msgstr ""
+msgstr "get.opensuse.org – draudzīgs sākumpunkts biežāk lietotajiem openSUSE tēliem"
 
 msgid "en.opensuse.org/Portal:Arm – the Arm portal with links and documentation"
-msgstr ""
+msgstr "en.opensuse.org/Portal:Arm – Arm portāls ar saitēm un dokumentāciju"
 
 msgid "download.opensuse.org/ports/aarch64/tumbleweed – for the brave who like manual browsing"
-msgstr ""
+msgstr "download.opensuse.org/ports/aarch64/tumbleweed – drosmīgajiem, kam patīk pārlūkot pašiem"
 
 msgid "Is openSUSE Tumbleweed Arm built together with x86_64 packages?"
-msgstr ""
+msgstr "Vai openSUSE Tumbleweed Arm būvē kopā ar x86_64 pakotnēm?"
 
 msgid "No, it’s built separately as part of openSUSE Ports"
-msgstr ""
+msgstr "Nē, to būvē atsevišķi openSUSE Ports ietvaros"
 
 msgid "Yes, it all comes from one magical build server"
-msgstr ""
+msgstr "Jā, viss nāk no viena maģiska būvēšanas servera"
 
 msgid "Only if the moon is in retrograde"
-msgstr ""
+msgstr "Tikai tad, ja Mēness kustas atpakaļgaitā"
 
 msgid "Yes, but it’s compiled by penguins"
-msgstr ""
+msgstr "Jā, bet to kompilē pingvīni"
 
 msgid "Which command is commonly used to write the openSUSE image to an SD card?"
-msgstr ""
+msgstr "Ar kuru komandu parasti ieraksta openSUSE tēlu SD kartē?"
 
 msgid "dd if=image.raw.xz of=/dev/sdX bs=4M status=progress"
-msgstr ""
+msgstr "dd if=image.raw.xz of=/dev/sdX bs=4M status=progress"
 
 msgid "sudo print-image-now"
-msgstr ""
+msgstr "sudo print-image-now"
 
 msgid "cat image > coffee"
-msgstr ""
+msgstr "cat tēls > kafija"
 
 msgid "rpm -i image.raw.xz"
-msgstr ""
+msgstr "rpm -i image.raw.xz"
 
 msgid "What type of storage can openSUSE Raspberry Pi images boot from?"
-msgstr ""
+msgstr "No kādām krātuvēm var sāknēt openSUSE Raspberry Pi tēlus?"
 
 msgid "SD card, USB, or NVMe (on Pi 5)"
-msgstr ""
+msgstr "SD karte, USB vai NVMe (Pi 5)"
 
 msgid "Only floppy disks with patience"
-msgstr ""
+msgstr "Tikai disketes un pacietība"
 
 msgid "Cloud sync via pigeon post"
-msgstr ""
+msgstr "Mākoņa sinhronizācija ar baložu pastu"
 
 msgid "Tape backup, if you believe hard enough"
-msgstr ""
+msgstr "Lentes dublējums, ja pietiekami stipri tic"
 
 msgid "What’s the best way to stay updated on openSUSE Arm development?"
-msgstr ""
+msgstr "Kā vislabāk sekot openSUSE Arm izstrādes jaunumiem?"
 
 msgid "Follow the openSUSE Arm mailing list and Matrix channel (details below)"
-msgstr ""
+msgstr "Sekot openSUSE Arm vēstkopai un Matrix kanālam (sīkāka informācija zemāk)"
 
 msgid "Ask ChatGPT for daily firmware leaks"
-msgstr ""
+msgstr "Katru dienu prasīt ChatGPT aparātprogrammatūras noplūdes"
 
 msgid "Consult the stars under a full moon"
-msgstr ""
+msgstr "Pilnmēness naktī jautāt padomu zvaigznēm"
 
 msgid "Refresh get.opensuse.org until it blinks"
-msgstr ""
+msgstr "Atsvaidzināt get.opensuse.org, līdz tā samirkšķinās"
 
 msgid "If you win this Raspberry Pi 5, what could you run on it first?"
-msgstr ""
+msgstr "Ja laimētu šo Raspberry Pi 5, ko uz tā varētu palaist vispirms?"
 
 msgid "Start with openSUSE Tumbleweed for Arm and explore a full Linux desktop experience"
-msgstr ""
+msgstr "Sākt ar openSUSE Tumbleweed for Arm un izpētīt pilnvērtīgu Linux darbvirsmu"
 
 msgid "Set up a personal home server with Nextcloud, Home Assistant, or your own openSUSE mirror"
-msgstr ""
+msgstr "Iekārtot personisku mājas serveri ar Nextcloud, Home Assistant vai savu openSUSE spoguli"
 
 msgid "Try fun experiments like retro gaming, media centers, or coding projects for kids"
-msgstr ""
+msgstr "Izmēģināt ko jautru: retro spēles, multivides centru vai programmēšanas projektus bērniem"
 
 msgid "Cockpit System Management"
-msgstr ""
+msgstr "Cockpit sistēmas pārvaldība"
 
 msgid "Discover Cockpit, one click at a time."
-msgstr ""
+msgstr "Iepazīstiet Cockpit pa vienam klikšķim."
 
 msgid "What is Cockpit?"
-msgstr ""
+msgstr "Kas ir Cockpit?"
 
 msgid "The secret place where SUSE Developers live"
-msgstr ""
+msgstr "Slepena vieta, kur dzīvo SUSE izstrādātāji"
 
 msgid "A flight simulator for Linux"
-msgstr ""
+msgstr "Lidojumu simulators Linux sistēmai"
 
 msgid "The new installer for openSUSE Tumbleweed and Leap"
-msgstr ""
+msgstr "Jaunais openSUSE Tumbleweed un Leap instalētājs"
 
 msgid "A web based system management utility for SUSE Linux"
-msgstr ""
+msgstr "SUSE Linux sistēmas pārvaldības rīks tīmekļa pārlūkā"
 
 msgid "How do you usually access the Cockpit interface?"
-msgstr ""
+msgstr "Kā parasti piekļūst Cockpit saskarnei?"
 
 msgid "Via a special VR headset provided by SUSE"
-msgstr ""
+msgstr "Ar īpašām SUSE sagādātām VR brillēm"
 
 msgid "Through email"
-msgstr ""
+msgstr "Pa e-pastu"
 
 msgid "From the shell, or through ssh"
-msgstr ""
+msgstr "No čaulas vai caur ssh"
 
 msgid "Through a webbrowser, port 9090"
-msgstr ""
+msgstr "Ar tīmekļa pārlūku, 9090. portā"
 
 msgid "If your SUSE server is acting grumpy, which location allows you to see CPU and Memory usage graphs?"
-msgstr ""
+msgstr "Ja jūsu SUSE serveris ir īgns, kur var apskatīt CPU un atmiņas lietojuma grafikus?"
 
 msgid "The Horoscope Section"
-msgstr ""
+msgstr "Horoskopu sadaļā"
 
 msgid "The Canteen Menu"
-msgstr ""
+msgstr "Ēdnīcas ēdienkartē"
 
 msgid "The Overview Tab, under System"
-msgstr ""
+msgstr "Cilnē „Pārskats” zem „Sistēma”"
 
 msgid "The Complaints Department (take a number)"
-msgstr ""
+msgstr "Sūdzību nodaļā (paņemiet numuriņu)"
 
 msgid "What happens if you use the Terminal Tab?"
-msgstr ""
+msgstr "Kas notiek, ja lieto cilni „Terminālis”?"
 
 msgid "You'll get a Linux command line prompt in your browser"
-msgstr ""
+msgstr "Pārlūkā parādās Linux komandrindas uzvedne"
 
 msgid "It opens a chat room with other SUSE Linux users"
-msgstr ""
+msgstr "Atveras tērzētava ar citiem SUSE Linux lietotājiem"
 
 msgid "You can play Tetris"
-msgstr ""
+msgstr "Var spēlēt Tetris"
 
 msgid "It shows DON'T PANIC, in large friendly letters"
-msgstr ""
+msgstr "Lieliem, draudzīgiem burtiem parādās NEKRĪTIET PANIKĀ"
 
 msgid "Your server is running out of space, where do you go to manage disks?"
-msgstr ""
+msgstr "Serverī beidzas vieta. Kur pārvaldīt diskus?"
 
 msgid "The Backpack Tab"
-msgstr ""
+msgstr "Cilnē „Mugursoma”"
 
 msgid "The Attic Tab"
-msgstr ""
+msgstr "Cilnē „Bēniņi”"
 
 msgid "The Storage Tab"
-msgstr ""
+msgstr "Cilnē „Krātuve”"
 
 msgid "The Closet Tab"
-msgstr ""
+msgstr "Cilnē „Skapis”"
 
 msgid "Who can directly log into Cockpit?"
-msgstr ""
+msgstr "Kas var tieši pierakstīties Cockpit?"
 
 msgid "All regular users on the system"
-msgstr ""
+msgstr "Visi parastie sistēmas lietotāji"
 
 msgid "Only root is allowed for system management"
-msgstr ""
+msgstr "Sistēmas pārvaldība atļauta tikai lietotājam root"
 
 msgid "The dedicated Cockpit user"
-msgstr ""
+msgstr "Īpašais Cockpit lietotājs"
 
 msgid "Everyone in the Cockpit group"
-msgstr ""
+msgstr "Visi grupas Cockpit dalībnieki"
 
 msgid "Can Cockpit be extended, can I customize it?"
-msgstr ""
+msgstr "Vai Cockpit var paplašināt un pielāgot?"
 
 msgid "The starter-kit from the upstream project provides a fully featured template"
-msgstr ""
+msgstr "Augšteces projekta starter-kit ir pilnvērtīga veidne"
 
 msgid "It's written in JavaScript and well understood by coding agents"
-msgstr ""
+msgstr "Tas rakstīts JavaScript valodā, un programmēšanas aģenti to labi saprot"
 
 msgid "It can be properly packaged in the SUSE Build Service"
-msgstr ""
+msgstr "To var kārtīgi sapakot SUSE Build Service pakalpojumā"
 
 msgid "All of the answers"
-msgstr ""
+msgstr "Visas atbildes"
 
 msgid "Which of the features are included?"
-msgstr ""
+msgstr "Kuras no šīm iespējām ir iekļautas?"
 
 msgid "VM managment, Network config, Firewall"
-msgstr ""
+msgstr "VM pārvaldība, tīkla konfigurācija, ugunsmūris"
 
 msgid "Container management, User and groups management, SELinux troubleshoot"
-msgstr ""
+msgstr "Konteineru pārvaldība, lietotāju un grupu pārvaldība, SELinux problēmu novēršana"
 
 msgid "Update and Repository management, systemd services management"
-msgstr ""
+msgstr "Atjauninājumu un repozitoriju pārvaldība, systemd pakalpojumu pārvaldība"
 
 msgid "All of them"
-msgstr ""
+msgstr "Visas"
 
 msgid "Does Cockpit replace the command line?"
-msgstr ""
+msgstr "Vai Cockpit aizstāj komandrindu?"
 
 msgid "It includes every feature that exists in your shell"
-msgstr ""
+msgstr "Tajā ir visas jūsu čaulas iespējas"
 
 msgid "With speech-to-text along with AI Cockpit even replaces itself"
-msgstr ""
+msgstr "Ar runas pārveidi tekstā un MI Cockpit aizstāj pat sevi"
 
 msgid "No, it's a companion that works alongside the command line"
-msgstr ""
+msgstr "Nē, tas ir palīgs, kas darbojas līdzās komandrindai"
 
 msgid "Cockpit and command line are mutually exclusive"
-msgstr ""
+msgstr "Cockpit un komandrinda viens otru izslēdz"
 
 msgid "Web based you say, I'm concerned about security. What additional measures does Cockpit implement?"
-msgstr ""
+msgstr "Tātad tīmeklī? Man rūp drošība. Kādu papildu aizsardzību piedāvā Cockpit?"
 
 msgid "Zero-factor authentication"
-msgstr ""
+msgstr "Nullfaktora autentifikācija"
 
 msgid "One-factor authentication"
-msgstr ""
+msgstr "Vienfaktora autentifikācija"
 
 msgid "Two-factor authentication"
-msgstr ""
+msgstr "Divfaktoru autentifikācija"
 
 msgid "Three-factor authentication"
-msgstr ""
+msgstr "Trīsfaktoru autentifikācija"
 
 msgid "I don't need this too often, why would I permenently run a web service in the background?"
-msgstr ""
+msgstr "Man to nevajag pārāk bieži. Kāpēc lai fonā pastāvīgi darbotos tīmekļa pakalpojums?"
 
 msgid "Cockpit is started through a systemd socket and only on demand"
-msgstr ""
+msgstr "Cockpit tiek startēts caur systemd ligzdu un tikai pēc pieprasījuma"
 
 msgid "Web services do not use any resources nowadays"
-msgstr ""
+msgstr "Mūsdienās tīmekļa pakalpojumi resursus nemaz nelieto"
 
 msgid "The firewall blocks it from using CPU and RAM"
-msgstr ""
+msgstr "Ugunsmūris neļauj tam lietot CPU un RAM"
 
 msgid "The combination of C, Python and JavaScript makes it so lightweight"
-msgstr ""
+msgstr "C, Python un JavaScript apvienojums padara to tik vieglu"
 
 msgid "Besides English, which languages does it support?"
-msgstr ""
+msgstr "Kādas valodas tas atbalsta bez angļu valodas?"
 
 msgid "Español, Deutsch, Svenska"
-msgstr ""
+msgstr "Español, Deutsch, Svenska"
 
 msgid "中文（中国）, Türkçe, Česky"
-msgstr ""
+msgstr "中文（中国）, Türkçe, Česky"
 
 msgid "All of them, and many more"
-msgstr ""
+msgstr "Visas minētās un vēl daudzas citas"
 
 msgid "日本語, Português, Français"
-msgstr ""
+msgstr "日本語, Português, Français"
 
 msgid "Immutability"
-msgstr ""
+msgstr "Nemaināmība"
 
 msgid "Let's learn something about our Immutable distros."
-msgstr ""
+msgstr "Uzzināsim kaut ko par mūsu nemaināmajiem distributīviem."
 
 msgid "In simple terms, how does 'transactional-update' powering our Immutable distros work?"
-msgstr ""
+msgstr "Vienkārši sakot, kā darbojas „transactional-update”, kas ir mūsu nemaināmo distributīvu pamatā?"
 
 msgid "Most system partitions are mounted read-only, preventing changes on disk."
-msgstr ""
+msgstr "Lielākā daļa sistēmas nodalījumu ir montēti tikai lasīšanai, tāpēc izmaiņas diskā nav iespējamas."
 
 msgid "Updates don’t affect the running system until rebooting into a new snapshot."
-msgstr ""
+msgstr "Atjauninājumi neietekmē darbojošos sistēmu, līdz tā tiek pārstartēta jaunā momentuzņēmumā."
 
 msgid "The system uses transactional-update for safe, atomic upgrades and easy rollback."
-msgstr ""
+msgstr "Sistēma ar transactional-update tiek droši un atomāri jaunināta un viegli atritināta."
 
 msgid "All options are correct"
-msgstr ""
+msgstr "Visas atbildes ir pareizas"
 
 msgid "Which of these are openSUSE Immutable distros?"
-msgstr ""
+msgstr "Kuri no šiem ir openSUSE nemaināmie distributīvi?"
 
 msgid "Silverblue, CoreOS"
-msgstr ""
+msgstr "Silverblue, CoreOS"
 
 msgid "MicroOS, Leap Micro, Aeon, Kalpa"
-msgstr ""
+msgstr "MicroOS, Leap Micro, Aeon, Kalpa"
 
 msgid "Argon, Krypton"
-msgstr ""
+msgstr "Argon, Krypton"
 
 msgid "Hurd, Darwin"
-msgstr ""
+msgstr "Hurd, Darwin"
 
 msgid "What is openSUSE MicroOS?"
-msgstr ""
+msgstr "Kas ir openSUSE MicroOS?"
 
 msgid "A rolling-release web browser"
-msgstr ""
+msgstr "Tīmekļa pārlūks ar nepārtrauktiem laidieniem"
 
 msgid "Micro Service OS built by the openSUSE community"
-msgstr ""
+msgstr "openSUSE kopienas veidota mikropakalpojumu OS"
 
 msgid "A package manager"
-msgstr ""
+msgstr "Pakotņu pārvaldnieks"
 
 msgid "A container runtime"
-msgstr ""
+msgstr "Konteineru izpildvide"
 
 msgid "Which desktop environment does openSUSE Aeon use by default?"
-msgstr ""
+msgstr "Kuru darbvirsmas vidi pēc noklusējuma lieto openSUSE Aeon?"
 
 msgid "KDE Plasma"
-msgstr ""
+msgstr "KDE Plasma"
 
 msgid "Xfce"
-msgstr ""
+msgstr "Xfce"
 
 msgid "GNOME"
-msgstr ""
+msgstr "GNOME"
 
 msgid "Enlightenment"
-msgstr ""
+msgstr "Enlightenment"
 
 msgid "Which desktop environment does openSUSE Kalpa use by default?"
-msgstr ""
+msgstr "Kuru darbvirsmas vidi pēc noklusējuma lieto openSUSE Kalpa?"
 
 msgid "What is the name of installer in openSUSE Aeon?"
-msgstr ""
+msgstr "Kā sauc openSUSE Aeon instalētāju?"
 
 msgid "tik"
-msgstr ""
+msgstr "tik"
 
 msgid "tak"
-msgstr ""
+msgstr "tak"
 
 msgid "Anaconda"
-msgstr ""
+msgstr "Anaconda"
 
 msgid "Agama"
-msgstr ""
+msgstr "Agama"
 
 msgid "What bootloader is used by default in openSUSE Aeon?"
-msgstr ""
+msgstr "Kuru sāknētāju pēc noklusējuma lieto openSUSE Aeon?"
 
 msgid "lilo"
-msgstr ""
+msgstr "lilo"
 
 msgid "systemd-boot"
-msgstr ""
+msgstr "systemd-boot"
 
 msgid "grub2"
-msgstr ""
+msgstr "grub2"
 
 msgid "BOOTMGR"
-msgstr ""
+msgstr "BOOTMGR"
 
 msgid "What do Aeon and Kalpa have in common?"
-msgstr ""
+msgstr "Kas kopīgs Aeon un Kalpa?"
 
 msgid "Both are based on MicroOS with a ready-to-use desktop."
-msgstr ""
+msgstr "Abu pamatā ir MicroOS ar lietošanai gatavu darbvirsmu."
 
 msgid "Both use transactional-updates for rpm installation."
-msgstr ""
+msgstr "Abi rpm instalēšanai lieto transactional-updates."
 
 msgid "Both promote distrobox and flatpaks for extra apps."
-msgstr ""
+msgstr "Abi papildu lietotnēm iesaka distrobox un flatpak."
 
 msgid "All options are correct."
-msgstr ""
+msgstr "Visas atbildes ir pareizas."
 
 msgid "Both Aeon and Kalpa have interesting names indirectly referring to a rolling release. How so?"
-msgstr ""
+msgstr "Gan Aeon, gan Kalpa ir interesanti nosaukumi, kas netieši norāda uz nepārtrauktiem laidieniem. Kādā veidā?"
 
 msgid "Both are ancient terms meaning long periods or cosmic cycles."
-msgstr ""
+msgstr "Abi ir seni vārdi, kas nozīmē ilgus laikmetus vai kosmiskus ciklus."
 
 msgid "Both are names of famous Western movies where rolling tumbleweed appeared."
-msgstr ""
+msgstr "Abi ir slavenu vesternu nosaukumi, kuros redzama ripojoša vējaslota."
 
 msgid "Both are very old nicknames of the original architect behind MicroOS."
-msgstr ""
+msgstr "Abas ir ļoti senas MicroOS pirmā arhitekta iesaukas."
 
 msgid "Both refer to software update tools in openSUSE."
-msgstr ""
+msgstr "Abi apzīmē openSUSE programmatūras atjaunināšanas rīkus."
 
 msgid "There was an experiment with a Sway-based immutable desktop in 2023. Do you know its name?"
-msgstr ""
+msgstr "2023. gadā bija eksperiments ar nemaināmu Sway darbvirsmu. Vai zināt, kā to sauca?"
 
 msgid "Greyhound"
-msgstr ""
+msgstr "Greyhound"
 
 msgid "Greybeard"
-msgstr ""
+msgstr "Greybeard"
 
 msgid "Bluehair"
-msgstr ""
+msgstr "Bluehair"
 
 msgid "Ultraviolet"
-msgstr ""
+msgstr "Ultraviolet"
 
 msgid "Which tool is used to safely update the base system in our Immutable distributions?"
-msgstr ""
+msgstr "Ar kuru rīku mūsu nemaināmajos distributīvos droši atjaunina pamata sistēmu?"
 
 msgid "zypper dup"
-msgstr ""
+msgstr "zypper dup"
 
 msgid "dnf upgrade"
-msgstr ""
+msgstr "dnf upgrade"
 
 msgid "transactional-update"
-msgstr ""
+msgstr "transactional-update"
 
 msgid "ostree pull"
-msgstr ""
+msgstr "ostree pull"
 
 msgid "How can you install an additional package?"
-msgstr ""
+msgstr "Kā var instalēt papildu pakotni?"
 
 msgid "zypper in"
-msgstr ""
+msgstr "zypper in"
 
 msgid "dnf install"
-msgstr ""
+msgstr "dnf install"
 
 msgid "transactional-update pkg install"
-msgstr ""
+msgstr "transactional-update pkg install"
 
 msgid "rpm-ostree install"
-msgstr ""
+msgstr "rpm-ostree install"
 
 msgid "Why is 'transactional-update shell' generally not recommended?"
-msgstr ""
+msgstr "Kāpēc „transactional-update shell” parasti nav ieteicams?"
 
 msgid "Because you can modify all parts of the system."
-msgstr ""
+msgstr "Jo var mainīt jebkuru sistēmas daļu."
 
 msgid "It creates wormholes into another dimension."
-msgstr ""
+msgstr "Tas rada tārpejas uz citu dimensiju."
 
 msgid "It can secretly migrate your system to Fedora."
-msgstr ""
+msgstr "Tas var slepus migrēt sistēmu uz Fedora."
 
 msgid "Geeko loses a hair every time you use it."
-msgstr ""
+msgstr "Katru reizi, kad to lietojat, Geeko izkrīt pa matam."
 
 msgid "How do our Immutable distros allow writing to /etc at runtime?"
-msgstr ""
+msgstr "Kā mūsu nemaināmie distributīvi izpildlaikā ļauj rakstīt direktorijā /etc?"
 
 msgid "By using overlayfs on top of /etc"
-msgstr ""
+msgstr "Virs /etc izmantojot overlayfs"
 
 msgid "By mounting a writable Btrfs subvolume directly"
-msgstr ""
+msgstr "Tieši montējot rakstāmu Btrfs apakšsējumu"
 
 msgid "By disabling read-only mode during boot"
-msgstr ""
+msgstr "Sāknēšanas laikā izslēdzot tikai lasīšanas režīmu"
 
 msgid "Through rpm-ostree layering"
-msgstr ""
+msgstr "Ar rpm-ostree slāņošanu"
 
 msgid "Aside from the update mechanism in Immutable distros, what other components SUPPORT transactional-updates?"
-msgstr ""
+msgstr "Kādas vēl komponentes bez nemaināmo distributīvu atjaunināšanas mehānisma ATBALSTA transactional-updates?"
 
 msgid "DNF"
-msgstr ""
+msgstr "DNF"
 
 msgid "Salt and Ansible"
-msgstr ""
+msgstr "Salt un Ansible"
 
 msgid "cockpit-tukit"
-msgstr ""
+msgstr "cockpit-tukit"
 
 msgid "Only one of the following immutable distributions has regular point releases, the rest are rolling. Which one?"
-msgstr ""
+msgstr "Tikai vienam no šiem nemaināmajiem distributīviem ir regulāri numurēti laidieni, pārējiem laidieni ir nepārtraukti. Kuram?"
 
 msgid "Leap Micro"
-msgstr ""
+msgstr "Leap Micro"
 
 msgid "MicroOS"
-msgstr ""
+msgstr "MicroOS"
 
 msgid "Aeon"
-msgstr ""
+msgstr "Aeon"
 
 msgid "Kalpa"
-msgstr ""
+msgstr "Kalpa"
 
 msgid "Kernel Ninja"
-msgstr ""
+msgstr "Kodola nindzja"
 
 msgid "Interesting facts about the kernel at SUSE and openSUSE"
-msgstr ""
+msgstr "Interesanti fakti par SUSE un openSUSE kodolu"
 
 msgid "What is roughly the size (MB) of base (squashfs) image of SUSE Automotive Linux OS?"
-msgstr ""
+msgstr "Cik liels (MB) aptuveni ir SUSE Automotive Linux OS pamata (squashfs) tēls?"
 
 msgid "~ 20MB"
-msgstr ""
+msgstr "~ 20 MB"
 
 msgid "~ 60MB"
-msgstr ""
+msgstr "~ 60 MB"
 
 msgid "~ 240MB"
-msgstr ""
+msgstr "~ 240 MB"
 
 msgid "~ 520MB"
-msgstr ""
+msgstr "~ 520 MB"
 
 msgid "How many configuration parameters (roughly) are adjusted in the real-time Linux kernel for automotive compared to standard SLES RT?"
-msgstr ""
+msgstr "Cik konfigurācijas parametru (aptuveni) ir mainīts automobiļiem paredzētajā reāllaika Linux kodolā salīdzinājumā ar standarta SLES RT?"
 
 msgid "~ 50"
-msgstr ""
+msgstr "~ 50"
 
 msgid "~ 500"
-msgstr ""
+msgstr "~ 500"
 
 msgid "~ 50000"
-msgstr ""
+msgstr "~ 50000"
 
 msgid "~ 500000"
-msgstr ""
+msgstr "~ 500000"
 
 msgid "How many patches were applied on top of the upstream kernel 15.6 (SLES 15 SP6) as of June 11 2025?"
-msgstr ""
+msgstr "Cik ielāpu 2025. gada 11. jūnijā bija likti virsū augšteces kodolam versijā 15.6 (SLES 15 SP6)?"
 
 msgid "4231"
-msgstr ""
+msgstr "4231"
 
 msgid "16102"
-msgstr ""
+msgstr "16102"
 
 msgid "32786"
-msgstr ""
+msgstr "32786"
 
 msgid "346870"
-msgstr ""
+msgstr "346870"
 
 msgid "Which kernel flavor is used by default in openSUSE Leap?"
-msgstr ""
+msgstr "Kuru kodola variantu pēc noklusējuma lieto openSUSE Leap?"
 
 msgid "kernel-suse"
-msgstr ""
+msgstr "kernel-suse"
 
 msgid "kernel-default"
-msgstr ""
+msgstr "kernel-default"
 
 msgid "kernel-leap"
-msgstr ""
+msgstr "kernel-leap"
 
 msgid "kernel-vanilla"
-msgstr ""
+msgstr "kernel-vanilla"
 
 msgid "What is the primary difference between kernel-default and kernel-rt in openSUSE?"
-msgstr ""
+msgstr "Ar ko openSUSE galvenokārt atšķiras kernel-default un kernel-rt?"
 
 msgid "kernel-rt supports older hardware"
-msgstr ""
+msgstr "kernel-rt atbalsta vecāku aparatūru"
 
 msgid "kernel-rt disables preemption"
-msgstr ""
+msgstr "kernel-rt atspējo izspiešanu"
 
 msgid "kernel-rt has full real-time preemption enabled"
-msgstr ""
+msgstr "kernel-rt ir ieslēgta pilna reāllaika izspiešana"
 
 msgid "kernel-rt has less security features"
-msgstr ""
+msgstr "kernel-rt ir mazāk drošības iespēju"
 
 msgid "What does 'PREEMPT_RT' enable in the Linux kernel?"
-msgstr ""
+msgstr "Ko Linux kodolā iespējo „PREEMPT_RT”?"
 
 msgid "Real-time audio streaming"
-msgstr ""
+msgstr "Reāllaika audio straumēšanu"
 
 msgid "Full preemption, reducing latency in critical sections"
-msgstr ""
+msgstr "Pilnu izspiešanu, kas samazina aizturi kritiskajās sekcijās"
 
 msgid "Faster boot times"
-msgstr ""
+msgstr "Ātrāku sāknēšanu"
 
 msgid "Better energy efficiency"
-msgstr ""
+msgstr "Labāku energoefektivitāti"
 
 msgid "What is the name of a (very) fast tool for expanding kernel patches?"
-msgstr ""
+msgstr "Kā sauc (ļoti) ātru rīku kodola ielāpu izvēršanai?"
 
 msgid "gitlab-kernel"
-msgstr ""
+msgstr "gitlab-kernel"
 
 msgid "obs-kernel"
-msgstr ""
+msgstr "obs-kernel"
 
 msgid "rapidquilt"
-msgstr ""
+msgstr "rapidquilt"
 
 msgid "susepatch"
-msgstr ""
+msgstr "susepatch"
 
 msgid "In openSUSE, where are kernel build configs usually stored in the source tree?"
-msgstr ""
+msgstr "Kur openSUSE pirmkoda kokā parasti glabājas kodola būvēšanas konfigurācijas?"
 
 msgid "configs/"
-msgstr ""
+msgstr "configs/"
 
 msgid "source/"
-msgstr ""
+msgstr "source/"
 
 msgid "etc/"
-msgstr ""
+msgstr "etc/"
 
 msgid "boot/"
-msgstr ""
+msgstr "boot/"
 
 msgid "What does the 'kernel-devel' package provide in openSUSE?"
-msgstr ""
+msgstr "Kas openSUSE sistēmā ir pakotnē „kernel-devel”?"
 
 msgid "Common kernel headers used as a base for building external kernel modules"
-msgstr ""
+msgstr "Kopīgās kodola galvenes, kas ir ārējo kodola moduļu būvēšanas pamats"
 
 msgid "Complete kernel source code required for debugging and building modules"
-msgstr ""
+msgstr "Pilns kodola pirmkods, kas vajadzīgs atkļūdošanai un moduļu būvēšanai"
 
 msgid "Documentation and manuals for the Linux kernel"
-msgstr ""
+msgstr "Linux kodola dokumentācija un rokasgrāmatas"
 
 msgid "A hidden picture of the latest SUSE kernel team's team building event"
-msgstr ""
+msgstr "Paslēpta bilde no SUSE kodola komandas pēdējā saliedēšanās pasākuma"
 
 msgid "Which of the following is a program to load kernel modules?"
-msgstr ""
+msgstr "Ar kuru no šīm programmām ielādē kodola moduļus?"
 
 msgid "mkinitrd"
-msgstr ""
+msgstr "mkinitrd"
 
 msgid "zypper"
-msgstr ""
+msgstr "zypper"
 
 msgid "modprobe"
-msgstr ""
+msgstr "modprobe"
 
 msgid "systemctl"
-msgstr ""
+msgstr "systemctl"
 
 msgid "How often is openSUSE Tumbleweed's kernel updated (typically)?"
-msgstr ""
+msgstr "Cik bieži (parasti) atjaunina openSUSE Tumbleweed kodolu?"
 
 msgid "Every 6 months"
-msgstr ""
+msgstr "Reizi 6 mēnešos"
 
 msgid "Once a year"
-msgstr ""
+msgstr "Reizi gadā"
 
 msgid "Weekly or even more frequently"
-msgstr ""
+msgstr "Reizi nedēļā vai pat biežāk"
 
 msgid "Only when Linus pushes a new tag"
-msgstr ""
+msgstr "Tikai tad, kad Linus publicē jaunu birku"
 
 msgid "What does the 'vanilla' kernel flavor in openSUSE represent?"
-msgstr ""
+msgstr "Ko openSUSE nozīmē kodola variants „vanilla”?"
 
 msgid "Kernel with experimental SUSE patches"
-msgstr ""
+msgstr "Kodols ar eksperimentāliem SUSE ielāpiem"
 
 msgid "Unmodified upstream Linux kernel"
-msgstr ""
+msgstr "Nemodificēts augšteces Linux kodols"
 
 msgid "Kernel optimized for servers"
-msgstr ""
+msgstr "Serveriem optimizēts kodols"
 
 msgid "Kernel with enhanced SELinux support"
-msgstr ""
+msgstr "Kodols ar uzlabotu SELinux atbalstu"
 
 msgid "Which kernel boot parameter will typically help you while debugging video driver issues?"
-msgstr ""
+msgstr "Kurš kodola sāknēšanas parametrs parasti palīdz atkļūdot videodraivera problēmas?"
 
 msgid "quiet"
-msgstr ""
+msgstr "quiet"
 
 msgid "nomodeset"
-msgstr ""
+msgstr "nomodeset"
 
 msgid "bumblebee"
-msgstr ""
+msgstr "bumblebee"
 
 msgid "noacpi"
-msgstr ""
+msgstr "noacpi"
 
 msgid "Which real-time scheduling policy is most deterministic in Linux?"
-msgstr ""
+msgstr "Kura reāllaika plānošanas politika Linux sistēmā ir visdeterminētākā?"
 
 msgid "SCHED_OTHER"
-msgstr ""
+msgstr "SCHED_OTHER"
 
 msgid "SCHED_FIFO"
-msgstr ""
+msgstr "SCHED_FIFO"
 
 msgid "SCHED_BATCH"
-msgstr ""
+msgstr "SCHED_BATCH"
 
 msgid "SCHED_IDLE"
-msgstr ""
+msgstr "SCHED_IDLE"
 
 msgid "What is the name of the package that provides additional firmware in openSUSE Leap?"
-msgstr ""
+msgstr "Kā sauc pakotni, kas openSUSE Leap sistēmā piedāvā papildu aparātprogrammatūru?"
 
 msgid "kernel-firmware-extra"
-msgstr ""
+msgstr "kernel-firmware-extra"
 
 msgid "firmware-addon-leap"
-msgstr ""
+msgstr "firmware-addon-leap"
 
 msgid "kernel-default-extra"
-msgstr ""
+msgstr "kernel-default-extra"
 
 msgid "suse-firmware-pack"
-msgstr ""
+msgstr "suse-firmware-pack"
 
 msgid "How can you enable AppArmor via the GRUB kernel command line in openSUSE?"
-msgstr ""
+msgstr "Kā openSUSE sistēmā iespējot AppArmor GRUB kodola komandrindā?"
 
 msgid "apparmor=1"
-msgstr ""
+msgstr "apparmor=1"
 
 msgid "security=apparmor"
-msgstr ""
+msgstr "security=apparmor"
 
 msgid "enable=apparmor"
-msgstr ""
+msgstr "enable=apparmor"
 
 msgid "selinux=off apparmor=on"
-msgstr ""
+msgstr "selinux=off apparmor=on"
 
 msgid "In the openSUSE kernel world, what does 'KOTD' stand for?"
-msgstr ""
+msgstr "Ko openSUSE kodola pasaulē nozīmē „KOTD”?"
 
 msgid "Kernel Of The Day — daily built kernels on OBS Kernel:xxx projects"
-msgstr ""
+msgstr "Kernel Of The Day (dienas kodols) – katru dienu būvēti kodoli OBS Kernel:xxx projektos"
 
 msgid "Knights Of The Old Repositories — the legendary kernel defenders"
-msgstr ""
+msgstr "Knights Of The Old Repositories (veco repozitoriju bruņinieki) – leģendārie kodola aizstāvji"
 
 msgid "Keep Our Tux Dancing — the secret kernel dance party"
-msgstr ""
+msgstr "Keep Our Tux Dancing (lai mūsu Tux dejo) – slepena kodola deju ballīte"
 
 msgid "Kernel Operators Training Division — Jedi-level kernel ninjas"
-msgstr ""
+msgstr "Kernel Operators Training Division (kodola operatoru mācību nodaļa) – džedaju līmeņa kodola nindzjas"
 
 msgid "SUSE is a top 6 Linux kernel contributor (LF 2017). About what percent of contributions does SUSE make?"
-msgstr ""
+msgstr "SUSE ir starp 6 lielākajiem Linux kodola līdzstrādniekiem (LF 2017). Cik procentu ieguldījuma aptuveni nāk no SUSE?"
 
 msgid "Less than 1%"
-msgstr ""
+msgstr "Mazāk nekā 1 %"
 
 msgid "Around 3%"
-msgstr ""
+msgstr "Ap 3 %"
 
 msgid "About 5%"
-msgstr ""
+msgstr "Aptuveni 5 %"
 
 msgid "More than 20%"
-msgstr ""
+msgstr "Vairāk nekā 20 %"
 
 msgid "Chameleon Fun for kids"
-msgstr ""
+msgstr "Hameleonu prieki bērniem"
 
 msgid "A colorful quiz about chameleons and openSUSE for curious kids!"
-msgstr ""
+msgstr "Krāsaina viktorīna par hameleoniem un openSUSE zinātkāriem bērniem!"
 
 msgid "What color can a chameleon turn into?"
-msgstr ""
+msgstr "Kādā krāsā var pārvērsties hameleons?"
 
 msgid "Only green"
-msgstr ""
+msgstr "Tikai zaļā"
 
 msgid "Any color, even purple!"
-msgstr ""
+msgstr "Jebkurā krāsā, pat violetā!"
 
 msgid "Many colors like green, brown, yellow"
-msgstr ""
+msgstr "Daudzās krāsās, piemēram, zaļā, brūnā, dzeltenā"
 
 msgid "Only black and white"
-msgstr ""
+msgstr "Tikai melnā un baltā"
 
 msgid "What is the mascot of openSUSE?"
-msgstr ""
+msgstr "Kas ir openSUSE talismans?"
 
 msgid "A penguin"
-msgstr ""
+msgstr "Pingvīns"
 
 msgid "A chameleon called Geeko"
-msgstr ""
+msgstr "Hameleons vārdā Geeko"
 
 msgid "A dragon"
-msgstr ""
+msgstr "Pūķis"
 
 msgid "A robot"
-msgstr ""
+msgstr "Robots"
 
 msgid "Why do chameleons change color?"
-msgstr ""
+msgstr "Kāpēc hameleoni maina krāsu?"
 
 msgid "To show how they feel or to hide"
-msgstr ""
+msgstr "Lai parādītu, kā jūtas, vai lai paslēptos"
 
 msgid "Because they are bored"
-msgstr ""
+msgstr "Jo viņiem ir garlaicīgi"
 
 msgid "Because they are cold-blooded robots"
-msgstr ""
+msgstr "Jo viņi ir aukstasiņu roboti"
 
 msgid "To glow in the dark"
-msgstr ""
+msgstr "Lai spīdētu tumsā"
 
 msgid "Chameleons are primarily found in which part of the world?"
-msgstr ""
+msgstr "Kurā pasaules daļā pārsvarā dzīvo hameleoni?"
 
 msgid "South America"
-msgstr ""
+msgstr "Dienvidamerikā"
 
 msgid "Africa and Madagascar"
-msgstr ""
+msgstr "Āfrikā un Madagaskarā"
 
 msgid "Southeast Asia"
-msgstr ""
+msgstr "Dienvidaustrumāzijā"
 
 msgid "Antarctica"
-msgstr ""
+msgstr "Antarktīdā"
 
 msgid "How do chameleons catch their food?"
-msgstr ""
+msgstr "Kā hameleoni noķer barību?"
 
 msgid "With their hands"
-msgstr ""
+msgstr "Ar rokām"
 
 msgid "With their long sticky tongue"
-msgstr ""
+msgstr "Ar garu, lipīgu mēli"
 
 msgid "By shouting at it"
-msgstr ""
+msgstr "Uz to kliedzot"
 
 msgid "With a net"
-msgstr ""
+msgstr "Ar tīklu"
 
 msgid "What do chameleons eat?"
-msgstr ""
+msgstr "Ko ēd hameleoni?"
 
 msgid "Ice cream"
-msgstr ""
+msgstr "Saldējumu"
 
 msgid "Insects"
-msgstr ""
+msgstr "Kukaiņus"
 
 msgid "Pineapples"
-msgstr ""
+msgstr "Ananasus"
 
 msgid "Hot dogs"
-msgstr ""
+msgstr "Hotdogus"
 
 msgid "What makes openSUSE special?"
-msgstr ""
+msgstr "Kas padara openSUSE īpašu?"
 
 msgid "It can talk to animals"
-msgstr ""
+msgstr "Tā prot sarunāties ar dzīvniekiem"
 
 msgid "It’s a modern, free operating system anyone can use — including you!"
-msgstr ""
+msgstr "Tā ir mūsdienīga, brīva operētājsistēma, ko var lietot ikviens, arī tu!"
 
 msgid "It’s made of chameleon scales"
-msgstr ""
+msgstr "Tā ir veidota no hameleona zvīņām"
 
 msgid "It’s only for secret agents"
-msgstr ""
+msgstr "Tā ir tikai slepenajiem aģentiem"
 
 msgid "Do all chameleons look the same?"
-msgstr ""
+msgstr "Vai visi hameleoni izskatās vienādi?"
 
 msgid "Yes, they are all green and grumpy"
-msgstr ""
+msgstr "Jā, visi ir zaļi un īgni"
 
 msgid "No, they come in many shapes, sizes, and colors"
-msgstr ""
+msgstr "Nē, tie ir dažādu formu, izmēru un krāsu"
 
 msgid "Yes, they all wear hats"
-msgstr ""
+msgstr "Jā, visi valkā cepures"
 
 msgid "They all wear openSUSE stickers"
-msgstr ""
+msgstr "Visiem ir openSUSE uzlīmes"
 
 msgid "What does the word 'open' in openSUSE mean?"
-msgstr ""
+msgstr "Ko nozīmē vārds „open” nosaukumā openSUSE?"
 
 msgid "It’s a password"
-msgstr ""
+msgstr "Tā ir parole"
 
 msgid "It means everyone can use it and help make it better"
-msgstr ""
+msgstr "Tas nozīmē, ka ikviens var to lietot un palīdzēt uzlabot"
 
 msgid "It’s only for opening doors"
-msgstr ""
+msgstr "Tas ir tikai durvju atvēršanai"
 
 msgid "It’s about opening candy wrappers"
-msgstr ""
+msgstr "Tas ir par konfekšu papīriņu attīšanu"
 
 msgid "Can chameleons move their eyes separately?"
-msgstr ""
+msgstr "Vai hameleoni var kustināt katru aci atsevišķi?"
 
 msgid "No, they blink both eyes together"
-msgstr ""
+msgstr "Nē, viņi mirkšķina abas acis reizē"
 
 msgid "Yes, they can look in two directions at once!"
-msgstr ""
+msgstr "Jā, viņi var skatīties divos virzienos vienlaikus!"
 
 msgid "They close one eye when sleeping"
-msgstr ""
+msgstr "Guļot viņi aizver vienu aci"
 
 msgid "No, their eyes are always closed"
-msgstr ""
+msgstr "Nē, viņu acis vienmēr ir aizvērtas"
 
 msgid "openSUSE Expert"
-msgstr ""
+msgstr "openSUSE eksperts"
 
 msgid "Challenge other users in our leaderboard. 30 seconds per question. Stop anytime."
-msgstr ""
+msgstr "Sacentieties ar citiem lietotājiem mūsu līderu sarakstā. 30 sekundes katram jautājumam. Pārtraukt var jebkurā brīdī."
 
 msgid "What is the mascot of openSUSE project?"
-msgstr ""
+msgstr "Kas ir openSUSE projekta talismans?"
 
 msgid "Pascal"
-msgstr ""
+msgstr "Pascal"
 
 msgid "TwoPac"
-msgstr ""
+msgstr "TwoPac"
 
 msgid "Geeko"
-msgstr ""
+msgstr "Geeko"
 
 msgid "BeefyMiracle"
-msgstr ""
+msgstr "BeefyMiracle"
 
 msgid "What is the main goal of the openSUSE project?"
-msgstr ""
+msgstr "Kāds ir openSUSE projekta galvenais mērķis?"
 
 msgid "Supporting and spreading open-source software"
-msgstr ""
+msgstr "Atbalstīt un izplatīt atvērtā pirmkoda programmatūru"
 
 msgid "Developing mobile applications"
-msgstr ""
+msgstr "Izstrādāt mobilās lietotnes"
 
 msgid "Producing video games"
-msgstr ""
+msgstr "Ražot videospēles"
 
 msgid "Research in artificial intelligence"
-msgstr ""
+msgstr "Pētīt mākslīgo intelektu"
 
 msgid "What are Aeon and Kalpa?"
-msgstr ""
+msgstr "Kas ir Aeon un Kalpa?"
 
 msgid "Modern 'Immutable' desktops with GNOME and KDE"
-msgstr ""
+msgstr "Mūsdienīgas „nemaināmās” darbvirsmas ar GNOME un KDE"
 
 msgid "Rolling distributions with transactional updates using flatpaks on the desktop"
-msgstr ""
+msgstr "Nepārtraukto laidienu distributīvi ar transakcionāliem atjauninājumiem un flatpak darbvirsmā"
 
 msgid "Distributions built on top of MicroOS"
-msgstr ""
+msgstr "Uz MicroOS būvēti distributīvi"
 
 msgid "Where was the openSUSE project founded?"
-msgstr ""
+msgstr "Kur tika dibināts openSUSE projekts?"
 
 msgid "In Choustníkovo Hradiště"
-msgstr ""
+msgstr "Choustníkovo Hradiště pilsētiņā"
 
 msgid "At LinuxWorld Conference & Expo 2005 in San Francisco"
-msgstr ""
+msgstr "LinuxWorld Conference & Expo 2005 Sanfrancisko"
 
 msgid "In Redmont"
-msgstr ""
+msgstr "Redmontā"
 
 msgid "At the University of Helsinki"
-msgstr ""
+msgstr "Helsinku Universitātē"
 
 msgid "What is the default filesystem in openSUSE?"
-msgstr ""
+msgstr "Kāda ir openSUSE noklusējuma datņu sistēma?"
 
 msgid "ReiserFS"
-msgstr ""
+msgstr "ReiserFS"
 
 msgid "Btrfs"
-msgstr ""
+msgstr "Btrfs"
 
 msgid "XFS"
-msgstr ""
+msgstr "XFS"
 
 msgid "InterPlanetary File System"
-msgstr ""
+msgstr "InterPlanetary File System"
 
 msgid "What’s the name of the new installer in Leap 16?"
-msgstr ""
+msgstr "Kā sauc jauno Leap 16 instalētāju?"
 
 msgid "Sypper"
-msgstr ""
+msgstr "Sypper"
 
 msgid "Cayman"
-msgstr ""
+msgstr "Cayman"
 
 msgid "Which openSUSE distribution is optimized for running containers and micro services?"
-msgstr ""
+msgstr "Kurš openSUSE distributīvs ir optimizēts konteineru un mikropakalpojumu darbināšanai?"
 
 msgid "MicroOS and Leap Micro"
-msgstr ""
+msgstr "MicroOS un Leap Micro"
 
 msgid "Tumbleweed"
-msgstr ""
+msgstr "Tumbleweed"
 
 msgid "Leap"
-msgstr ""
+msgstr "Leap"
 
 msgid "Slowroll"
-msgstr ""
+msgstr "Slowroll"
 
 msgid "Which openSUSE rolling distribution offers a calmer alternative to Tumbleweed for users who prefer fewer surprises?"
-msgstr ""
+msgstr "Kurš openSUSE nepārtraukto laidienu distributīvs ir rāmāka Tumbleweed alternatīva lietotājiem, kam patīk mazāk pārsteigumu?"
 
 msgid "Tumblebleed"
-msgstr ""
+msgstr "Tumblebleed"
 
 msgid "Leapfrog"
-msgstr ""
+msgstr "Leapfrog"
 
 msgid "Zyppernap"
-msgstr ""
+msgstr "Zyppernap"
 
 msgid "What is Leap 16.0?"
-msgstr ""
+msgstr "Kas ir Leap 16.0?"
 
 msgid "A traditional Linux distribution, the successor to Leap 15.6, released in Fall 2025"
-msgstr ""
+msgstr "Tradicionāls Linux distributīvs, Leap 15.6 pēctecis, izlaists 2025. gada rudenī"
 
 msgid "An immutable distribution with GNOME and KDE"
-msgstr ""
+msgstr "Nemaināms distributīvs ar GNOME un KDE"
 
 msgid "A rolling release for mobile devices"
-msgstr ""
+msgstr "Nepārtraukto laidienu distributīvs mobilajām ierīcēm"
 
 msgid "A container-focused system like MicroOS"
-msgstr ""
+msgstr "Uz konteineriem vērsta sistēma, līdzīga MicroOS"
 
 msgid "Which desktop environment is the default for openSUSE Leap 15?"
-msgstr ""
+msgstr "Kura darbvirsmas vide ir openSUSE Leap 15 noklusējuma?"
 
 msgid "There is no default. We leave choice to the user."
-msgstr ""
+msgstr "Noklusējuma nav. Izvēli atstājam lietotājam."
 
 msgid "What is the name of the openSUSE build system?"
-msgstr ""
+msgstr "Kā sauc openSUSE būvēšanas sistēmu?"
 
 msgid "OBS (Open Build Service)"
-msgstr ""
+msgstr "OBS (Open Build Service)"
 
 msgid "Weblate"
-msgstr ""
+msgstr "Weblate"
 
 msgid "Koji"
-msgstr ""
+msgstr "Koji"
 
 msgid "Autobuilder"
-msgstr ""
+msgstr "Autobuilder"
 
 msgid "How can you make changes to a root partition on a transactional-update based system?"
-msgstr ""
+msgstr "Kā var mainīt saknes nodalījumu sistēmā, kuras pamatā ir transactional-update?"
 
 msgid "Use transactional-update command and reboot into a new snapshot"
-msgstr ""
+msgstr "Izpildīt transactional-update komandu un pārstartēt jaunā momentuzņēmumā"
 
 msgid "By using sudo-sudo to gain giga privileges"
-msgstr ""
+msgstr "Ar sudo-sudo iegūt giga privilēģijas"
 
 msgid "By using Salt or Ansible"
-msgstr ""
+msgstr "Izmantot Salt vai Ansible"
 
 msgid "You have to edit files under a user netrunner and cross fingers"
-msgstr ""
+msgstr "Datnes jārediģē lietotājam netrunner, sakrustojot pirkstus"
 
 msgid "What is 'YaST'?"
-msgstr ""
+msgstr "Kas ir „YaST”?"
 
 msgid "A chameleon species native to Africa"
-msgstr ""
+msgstr "Hameleonu suga, kuras dzimtene ir Āfrika"
 
 msgid "A free software for configuration of operating system"
-msgstr ""
+msgstr "Brīva programmatūra operētājsistēmas konfigurēšanai"
 
 msgid "The default web browser"
-msgstr ""
+msgstr "Noklusējuma tīmekļa pārlūks"
 
 msgid "A programming language"
-msgstr ""
+msgstr "Programmēšanas valoda"
 
 msgid "tao"
-msgstr ""
+msgstr "tao"
 
 msgid "What is the go-to place to learn about projects from Rancher and SUSE?"
-msgstr ""
+msgstr "Kur vislabāk mācīties par Rancher un SUSE projektiem?"
 
 msgid "Rancher Academy"
-msgstr ""
+msgstr "Rancher Academy"
 
 msgid "Cow College"
-msgstr ""
+msgstr "Cow College"
 
 msgid "Moo University"
-msgstr ""
+msgstr "Moo University"
 
 msgid "Cowboy Hat"
-msgstr ""
+msgstr "Cowboy Hat"
 
 msgid "Where can you install additional packages or packages with changes that didn't make it into the main distribution?"
-msgstr ""
+msgstr "No kurienes var instalēt papildu pakotnes vai pakotnes ar izmaiņām, kas nav iekļautas galvenajā distributīvā?"
 
 msgid "With a single click from software.opensuse.org"
-msgstr ""
+msgstr "Ar vienu klikšķi no software.opensuse.org"
 
 msgid "By browsing the myriad of projects on OBS build.opensuse.org"
-msgstr ""
+msgstr "Pārlūkojot neskaitāmos OBS projektus vietnē build.opensuse.org"
 
 msgid "Through command opi, from the Packman repository or from Flathub"
-msgstr ""
+msgstr "Ar komandu opi, no Packman repozitorija vai no Flathub"
 
 msgid "When submitting packages to openSUSE, where do you send them (metaphorically)?"
-msgstr ""
+msgstr "Uz kurieni (tēlaini runājot) sūta pakotnes, ko iesniedz openSUSE?"
 
 msgid "build.opensuse.org, not a carrier pigeon"
-msgstr ""
+msgstr "build.opensuse.org, nevis ar pasta balodi"
 
 msgid "To the cloud (literally)"
-msgstr ""
+msgstr "Mākonī (burtiski)"
 
 msgid "By email to the Geeko mascot"
-msgstr ""
+msgstr "Pa e-pastu talismanam Geeko"
 
 msgid "Via smoke signals from Nuremberg"
-msgstr ""
+msgstr "Ar dūmu signāliem no Nirnbergas"
 
 msgid "Where can you check the current status of openSUSE infrastructure?"
-msgstr ""
+msgstr "Kur var pārbaudīt openSUSE infrastruktūras pašreizējo stāvokli?"
 
 msgid "status.opensuse.org"
-msgstr ""
+msgstr "status.opensuse.org"
 
 msgid "isopensusedown.com"
-msgstr ""
+msgstr "isopensusedown.com"
 
 msgid "yast-status-viewer"
-msgstr ""
+msgstr "yast-status-viewer"
 
 msgid "zypper up --ping"
-msgstr ""
+msgstr "zypper up --ping"
 
 msgid "What is the name of the new package manager GUI replacing YaST?"
-msgstr ""
+msgstr "Kā sauc jauno pakotņu pārvaldnieka GUI, kas aizstāj YaST?"
 
 msgid "Gandalf"
-msgstr ""
+msgstr "Gandalf"
 
 msgid "Zypperella"
-msgstr ""
+msgstr "Zypperella"
 
 msgid "Myrlyn"
-msgstr ""
+msgstr "Myrlyn"
 
 msgid "DnfDumbledore"
-msgstr ""
+msgstr "DnfDumbledore"
 
 msgid "How often does openSUSE Leap release a new stable version?"
-msgstr ""
+msgstr "Cik bieži iznāk jauna stabila openSUSE Leap versija?"
 
 msgid "Every 5 years when the stars align"
-msgstr ""
+msgstr "Reizi 5 gados, kad zvaigznes ir labvēlīgas"
 
 msgid "Every 12 months with 6 months overlap"
-msgstr ""
+msgstr "Reizi 12 mēnešos ar 6 mēnešu pārklāšanos"
 
 msgid "Every month"
-msgstr ""
+msgstr "Katru mēnesi"
 
 msgid "When the Geeko gets bored"
-msgstr ""
+msgstr "Kad Geeko kļūst garlaicīgi"
 
 msgid "Which openSUSE service is used for localization and translation management?"
-msgstr ""
+msgstr "Kuru openSUSE pakalpojumu izmanto lokalizācijai un tulkojumu pārvaldībai?"
 
 msgid "OBS"
-msgstr ""
+msgstr "OBS"
 
 msgid "Build Service"
 msgstr ""
 
 msgid "Kickstart"
-msgstr ""
+msgstr "Kickstart"
 
 msgid "What command would you use to update software packages on openSUSE from the terminal?"
-msgstr ""
+msgstr "Ar kuru komandu terminālī atjaunina openSUSE programmatūras pakotnes?"
 
 msgid "zypper update"
-msgstr ""
+msgstr "zypper update"
 
 msgid "apt-get update"
-msgstr ""
+msgstr "apt-get update"
 
 msgid "pacman -Syu"
-msgstr ""
+msgstr "pacman -Syu"
 
 msgid "What does Tumbleweed represent in openSUSE?"
-msgstr ""
+msgstr "Kas ir openSUSE Tumbleweed?"
 
 msgid "A rolling release distribution"
-msgstr ""
+msgstr "Nepārtraukto laidienu distributīvs"
 
 msgid "A desktop environment"
-msgstr ""
+msgstr "Darbvirsmas vide"
 
 msgid "The mascot"
-msgstr ""
+msgstr "Talismans"
 
 msgid "An installer"
-msgstr ""
+msgstr "Instalētājs"
 
 msgid "Which openSUSE distribution is known for being a stable point release?"
-msgstr ""
+msgstr "Kurš openSUSE distributīvs ir pazīstams ar stabiliem numurētiem laidieniem?"
 
 msgid "What is the primary focus of openSUSE MicroOS?"
-msgstr ""
+msgstr "Kas ir openSUSE MicroOS galvenais uzdevums?"
 
 msgid "Immutable OS optimized for containers and microservices"
-msgstr ""
+msgstr "Nemaināma OS, kas optimizēta konteineriem un mikropakalpojumiem"
 
 msgid "Gaming"
-msgstr ""
+msgstr "Spēlēšana"
 
 msgid "Desktop productivity"
-msgstr ""
+msgstr "Produktivitāte darbvirsmā"
 
 msgid "Scientific computing"
-msgstr ""
+msgstr "Zinātniskie aprēķini"
 
 msgid "What tool is used to create and manage snapshots on openSUSE?"
-msgstr ""
+msgstr "Ar kuru rīku openSUSE sistēmā veido un pārvalda momentuzņēmumus?"
 
 msgid "snapper"
-msgstr ""
+msgstr "snapper"
 
 msgid "timeshift"
-msgstr ""
+msgstr "timeshift"
 
 msgid "btrfs-snap"
-msgstr ""
+msgstr "btrfs-snap"
 
 msgid "rsnapshot"
-msgstr ""
+msgstr "rsnapshot"
 
 msgid "What is openSUSE's default text editor?"
-msgstr ""
+msgstr "Kāds ir openSUSE noklusējuma teksta redaktors?"
 
 msgid "vim"
-msgstr ""
+msgstr "vim"
 
 msgid "nano"
-msgstr ""
+msgstr "nano"
 
 msgid "emacs"
-msgstr ""
+msgstr "emacs"
 
 msgid "gedit"
-msgstr ""
+msgstr "gedit"
 
 msgid "Which command would install a package in openSUSE?"
-msgstr ""
+msgstr "Ar kuru komandu openSUSE sistēmā instalē pakotni?"
 
 msgid "zypper install package-name"
-msgstr ""
+msgstr "zypper install pakotnes-nosaukums"
 
 msgid "apt-get install package-name"
-msgstr ""
+msgstr "apt-get install pakotnes-nosaukums"
 
 msgid "dnf install package-name"
-msgstr ""
+msgstr "dnf install pakotnes-nosaukums"
 
 msgid "pacman -S package-name"
-msgstr ""
+msgstr "pacman -S pakotnes-nosaukums"
 
 msgid "What is the name of the official openSUSE community forum?"
-msgstr ""
+msgstr "Kā sauc oficiālo openSUSE kopienas forumu?"
 
 msgid "forums.opensuse.org"
-msgstr ""
+msgstr "forums.opensuse.org"
 
 msgid "discuss.opensuse.com"
-msgstr ""
+msgstr "discuss.opensuse.com"
 
 msgid "geeko-talk.net"
-msgstr ""
+msgstr "geeko-talk.net"
 
 msgid "opensuse-chat.org"
-msgstr ""
+msgstr "opensuse-chat.org"
 
 msgid "Which tool is recommended for managing software repositories and packages in openSUSE?"
-msgstr ""
+msgstr "Kurš rīks ir ieteicams openSUSE programmatūras repozitoriju un pakotņu pārvaldībai?"
 
 msgid "yum"
-msgstr ""
+msgstr "yum"
 
 msgid "apt"
-msgstr ""
+msgstr "apt"
 
 msgid "pacman"
-msgstr ""
+msgstr "pacman"
 
 msgid "What is the name of openSUSE's flagship rolling release?"
-msgstr ""
+msgstr "Kā sauc openSUSE galveno nepārtraukto laidienu distributīvu?"
 
 msgid "What command will list all repositories in openSUSE?"
-msgstr ""
+msgstr "Kura komanda parāda visu openSUSE repozitoriju sarakstu?"
 
 msgid "zypper repos"
-msgstr ""
+msgstr "zypper repos"
 
 msgid "apt list"
-msgstr ""
+msgstr "apt list"
 
 msgid "dnf repolist"
-msgstr ""
+msgstr "dnf repolist"
 
 msgid "pacman -Q"
-msgstr ""
+msgstr "pacman -Q"
 
 msgid "What is the primary license used by openSUSE?"
-msgstr ""
+msgstr "Kuru licenci openSUSE galvenokārt izmanto?"
 
 msgid "GPL (GNU General Public License)"
-msgstr ""
+msgstr "GPL (GNU vispārējā publiskā licence)"
 
 msgid "MIT License"
-msgstr ""
+msgstr "MIT licence"
 
 msgid "Apache License"
-msgstr ""
+msgstr "Apache licence"
 
 msgid "Proprietary"
-msgstr ""
+msgstr "Īpašnieka licence"
 
 msgid "What does OBS stand for in openSUSE context?"
-msgstr ""
+msgstr "Ko openSUSE kontekstā nozīmē OBS?"
 
 msgid "Open Build Service"
-msgstr ""
+msgstr "Open Build Service"
 
 msgid "Online Backup System"
-msgstr ""
+msgstr "Online Backup System"
 
 msgid "Open Box Scheduler"
-msgstr ""
+msgstr "Open Box Scheduler"
 
 msgid "Official Build System"
-msgstr ""
+msgstr "Official Build System"
 
 msgid "Which openSUSE service provides live build environments and package repositories?"
-msgstr ""
+msgstr "Kurš openSUSE pakalpojums nodrošina būvēšanas vides un pakotņu repozitorijus?"
 
 msgid "Open Build Service (OBS)"
-msgstr ""
+msgstr "Open Build Service (OBS)"
 
 msgid "YaST"
-msgstr ""
+msgstr "YaST"
 
 msgid "Snapper"
-msgstr ""
+msgstr "Snapper"
 
 msgid "What is the openSUSE project's primary goal?"
-msgstr ""
+msgstr "Kāds ir openSUSE projekta galvenais uzdevums?"
 
 msgid "Promoting and supporting free and open source software"
-msgstr ""
+msgstr "Popularizēt un atbalstīt brīvo un atvērtā pirmkoda programmatūru"
 
 msgid "Creating proprietary software"
-msgstr ""
+msgstr "Veidot īpašnieka programmatūru"
 
 msgid "Developing video games"
-msgstr ""
+msgstr "Izstrādāt videospēles"
 
 msgid "Providing cloud services"
-msgstr ""
+msgstr "Sniegt mākoņpakalpojumus"
 
 msgid "Which openSUSE tool is used for system configuration and management?"
-msgstr ""
+msgstr "Kuru openSUSE rīku lieto sistēmas konfigurēšanai un pārvaldībai?"
 
 msgid "Gnome Control Center"
-msgstr ""
+msgstr "Gnome vadības centrs"
 
 msgid "KDE System Settings"
-msgstr ""
+msgstr "KDE sistēmas iestatījumi"
 
 msgid "Synaptic"
-msgstr ""
+msgstr "Synaptic"
 
 msgid "What is the command to check system snapshots on openSUSE?"
-msgstr ""
+msgstr "Ar kuru komandu openSUSE sistēmā apskata sistēmas momentuzņēmumus?"
 
 msgid "snapper list"
-msgstr ""
+msgstr "snapper list"
 
 msgid "timeshift --list"
-msgstr ""
+msgstr "timeshift --list"
 
 msgid "btrfs subvolume list"
-msgstr ""
+msgstr "btrfs subvolume list"
 
 msgid "rsnapshot config"
-msgstr ""
+msgstr "rsnapshot config"
 
 msgid "What package format does openSUSE use?"
-msgstr ""
+msgstr "Kuru pakotņu formātu lieto openSUSE?"
 
 msgid "RPM"
-msgstr ""
+msgstr "RPM"
 
 msgid "DEB"
-msgstr ""
+msgstr "DEB"
 
 msgid "PKG"
-msgstr ""
+msgstr "PKG"
 
 msgid "APK"
-msgstr ""
+msgstr "APK"
 
 msgid "What is the default shell in openSUSE?"
-msgstr ""
+msgstr "Kāda ir openSUSE noklusējuma čaula?"
 
 msgid "bash"
-msgstr ""
+msgstr "bash"
 
 msgid "zsh"
-msgstr ""
+msgstr "zsh"
 
 msgid "fish"
-msgstr ""
+msgstr "fish"
 
 msgid "csh"
-msgstr ""
+msgstr "csh"
 
 msgid "Which of these is a community-driven openSUSE version?"
-msgstr ""
+msgstr "Kura no šīm ir kopienas veidota openSUSE versija?"
 
 msgid "SUSE Linux Enterprise"
-msgstr ""
+msgstr "SUSE Linux Enterprise"
 
 msgid "openSUSE Greenhorn"
-msgstr ""
+msgstr "openSUSE zaļknābis"
 
 msgid "Don't worry this quiz is mostly educational. No need to know all the answers."
-msgstr ""
+msgstr "Neuztraucieties, šī viktorīna galvenokārt ir izglītojoša. Nav jāzina visas atbildes."
 
 msgid "Which of the following package managers is commonly used in openSUSE?"
-msgstr ""
+msgstr "Kuru no šiem pakotņu pārvaldniekiem parasti lieto openSUSE?"
 
 msgid "Yum"
-msgstr ""
+msgstr "Yum"
 
 msgid "Zypper"
-msgstr ""
+msgstr "Zypper"
 
 msgid "Pacman"
-msgstr ""
+msgstr "Pacman"
 
 msgid "Can you play Windows games on openSUSE?"
-msgstr ""
+msgstr "Vai openSUSE sistēmā var spēlēt Windows spēles?"
 
 msgid "No way, only Windows can do that"
-msgstr ""
+msgstr "Nekādā gadījumā, to spēj tikai Windows"
 
 msgid "Of course! Just fire up Steam and game on"
-msgstr ""
+msgstr "Protams! Palaidiet Steam un spēlējiet"
 
 msgid "Only if you summon the gaming gods"
-msgstr ""
+msgstr "Tikai tad, ja piesauc spēļu dievus"
 
 msgid "You need a secret handshake first"
-msgstr ""
+msgstr "Vispirms jāzina slepenais rokasspiediens"
 
 msgid "Where can you download openSUSE installation images?"
-msgstr ""
+msgstr "Kur var lejupielādēt openSUSE instalēšanas tēlus?"
 
 msgid "Only from mysterious USB sticks left in coffee shops"
-msgstr ""
+msgstr "Tikai no noslēpumainām USB zibatmiņām, kas pamestas kafejnīcās"
 
 msgid "From get.opensuse.org"
-msgstr ""
+msgstr "No get.opensuse.org"
 
 msgid "By yelling 'YaST' into your terminal"
-msgstr ""
+msgstr "Terminālī skaļi kliedzot „YaST”"
 
 msgid "You can’t, they’re distributed via carrier pigeon"
-msgstr ""
+msgstr "Nekur, tos piegādā pasta baloži"
 
 msgid "Where should you report issues you find in openSUSE?"
-msgstr ""
+msgstr "Kur ziņot par openSUSE atrastajām problēmām?"
 
 msgid "Just shout at your screen and hope for the best"
-msgstr ""
+msgstr "Vienkārši bļaut uz ekrānu un cerēt uz labāko"
 
 msgid "Send a strongly worded letter to Geeko"
-msgstr ""
+msgstr "Nosūtīt Geeko bargu vēstuli"
 
 msgid "Submit it on bugzilla.opensuse.org"
-msgstr ""
+msgstr "Iesniegt vietnē bugzilla.opensuse.org"
 
 msgid "Write it in your diary and move on"
-msgstr ""
+msgstr "Ierakstīt dienasgrāmatā un dzīvot tālāk"
 
 msgid "Where can you find events to join and participate in with the openSUSE community?"
-msgstr ""
+msgstr "Kur atrast pasākumus, kuros piedalīties kopā ar openSUSE kopienu?"
 
 msgid "Try decoding ancient Geeko scrolls"
-msgstr ""
+msgstr "Mēģināt atšifrēt senos Geeko tīstokļus"
 
 msgid "On calendar.opensuse.org"
-msgstr ""
+msgstr "Vietnē calendar.opensuse.org"
 
 msgid "Look under your keyboard for hidden clues"
-msgstr ""
+msgstr "Meklēt slepenas norādes zem tastatūras"
 
 msgid "Events are revealed only during a full moon"
-msgstr ""
+msgstr "Pasākumi atklājas tikai pilnmēness laikā"
 
 msgid "Where can you ask for help when you're lost in the openSUSE universe?"
-msgstr ""
+msgstr "Kur lūgt palīdzību, ja esat apmaldījies openSUSE visumā?"
 
 msgid "openSUSE Introduction"
-msgstr ""
+msgstr "Ievads openSUSE"
 
 msgid "Discover openSUSE, one click at a time."
-msgstr ""
+msgstr "Iepazīstiet openSUSE pa vienam klikšķim."
 
 msgid "What is openSUSE?"
-msgstr ""
+msgstr "Kas ir openSUSE?"
 
 msgid "A project supported by SUSE, made for everyone"
-msgstr ""
+msgstr "SUSE atbalstīts projekts, kas veidots ikvienam"
 
 msgid "More than just one Linux distribution"
-msgstr ""
+msgstr "Vairāk nekā tikai viens Linux distributīvs"
 
 msgid "A friendly place to build software and learn new tools"
-msgstr ""
+msgstr "Draudzīga vieta, kur būvēt programmatūru un apgūt jaunus rīkus"
 
 msgid "All of these things together"
-msgstr ""
+msgstr "Tas viss kopā"
 
 msgid "openSUSE just celebrated its 20th birthday! In which year did that happen?"
-msgstr ""
+msgstr "openSUSE nupat nosvinēja 20. dzimšanas dienu! Kurā gadā tas notika?"
 
 msgid "2025 - Year of the Linux Desktop"
-msgstr ""
+msgstr "2025 – Linux darbvirsmas gads"
 
 msgid "1998 – that’s when Google started, not openSUSE"
-msgstr ""
+msgstr "1998 – tad sāka Google, nevis openSUSE"
 
 msgid "1994 – that’s the first SUSE Linux, not openSUSE"
-msgstr ""
+msgstr "1994 – tas ir pirmais SUSE Linux, nevis openSUSE"
 
 msgid "2005 – the year openSUSE was born, but not 20 years ago"
-msgstr ""
+msgstr "2005 – gads, kad piedzima openSUSE, bet ne 20. jubileja"
 
 msgid "openSUSE has two main ways of getting updates. One is a big release once a year, the other gives updates all the time. What are they called?"
-msgstr ""
+msgstr "openSUSE atjauninājumus var saņemt divos galvenajos veidos: viens lielais laidiens gadā vai atjauninājumi visu laiku. Kā tos sauc?"
 
 msgid "Stable and Rolling"
-msgstr ""
+msgstr "Stabilie un nepārtrauktie"
 
 msgid "Stable and Wobbly"
-msgstr ""
+msgstr "Stabilie un ļodzīgie"
 
 msgid "Rolling and Sitting"
-msgstr ""
+msgstr "Ripojošie un sēdošie"
 
 msgid "Rolling and Leaping"
-msgstr ""
+msgstr "Ripojošie un lecošie"
 
 msgid "Which openSUSE versions are Rolling (always up-to-date)?"
-msgstr ""
+msgstr "Kurām openSUSE versijām laidieni ir nepārtraukti (vienmēr aktuālas)?"
 
 msgid "Aeon, Kalpa, and MicroOS"
-msgstr ""
+msgstr "Aeon, Kalpa un MicroOS"
 
 msgid "Slowroll and Slowroll Micro"
-msgstr ""
+msgstr "Slowroll un Slowroll Micro"
 
 msgid "All of these are Rolling"
-msgstr ""
+msgstr "Visām šīm"
 
 msgid "Leap and Leap Micro are our Stable distributions. What does that mean?"
-msgstr ""
+msgstr "Leap un Leap Micro ir mūsu stabilie distributīvi. Ko tas nozīmē?"
 
 msgid "Each minor release receive updates for about 24 months"
-msgstr ""
+msgstr "Katrs mazais laidiens saņem atjauninājumus aptuveni 24 mēnešus"
 
 msgid "They have one big release every 12 months"
-msgstr ""
+msgstr "Tiem ir viens liels laidiens reizi 12 mēnešos"
 
 msgid "They come with release parties everyone can join 🎉"
-msgstr ""
+msgstr "Kopā ar tiem nāk laidiena ballītes, kurās var piedalīties ikviens 🎉"
 
 msgid "All of the above (and you can stay on Leap 16 until 2033!)"
-msgstr ""
+msgstr "Viss iepriekš minētais (un ar Leap 16 var palikt līdz 2033. gadam!)"
 
 msgid "openSUSE also has “immutable” editions. What does that mean?"
-msgstr ""
+msgstr "openSUSE ir arī „nemaināmi” izdevumi. Ko tas nozīmē?"
 
 msgid "They use a read-only system base and update safely with special tools"
-msgstr ""
+msgstr "Tiem ir tikai lasāms sistēmas pamats, un tos droši atjaunina ar īpašiem rīkiem"
 
 msgid "They cannot be installed on laptops"
-msgstr ""
+msgstr "Tos nevar instalēt klēpjdatoros"
 
 msgid "They are distributions that never change wallpapers"
-msgstr ""
+msgstr "Tie ir distributīvi, kas nekad nemaina fona attēlu"
 
 msgid "They come only as DVDs by mail"
-msgstr ""
+msgstr "Tos piegādā tikai DVD veidā pa pastu"
 
 msgid "What is Slowroll?"
-msgstr ""
+msgstr "Kas ir Slowroll?"
 
 msgid "A variant of Tumbleweed with updates grouped into tested batches"
-msgstr ""
+msgstr "Tumbleweed variants ar atjauninājumiem, kas apvienoti testētās grupās"
 
 msgid "A racing game mode in Linux"
-msgstr ""
+msgstr "Autosacīkšu spēles režīms Linux sistēmā"
 
 msgid "A distribution that only updates once per decade"
-msgstr ""
+msgstr "Distributīvs, ko atjaunina tikai reizi desmit gados"
 
 msgid "The mascot’s new nickname"
-msgstr ""
+msgstr "Talismana jaunā iesauka"
 
 msgid "What are some of the key openSUSE community tools and projects?"
-msgstr ""
+msgstr "Nosauciet dažus galvenos openSUSE kopienas rīkus un projektus."
 
 msgid "Open Build Service (OBS) for building software"
-msgstr ""
+msgstr "Open Build Service (OBS) programmatūras būvēšanai"
 
 msgid "openQA for automated testing"
-msgstr ""
+msgstr "openQA automatizētai testēšanai"
 
 msgid "The Wiki, Weblate, forums, and more"
-msgstr ""
+msgstr "Viki, Weblate, forumi un vēl citi"
 
 msgid "All of these are part of openSUSE"
-msgstr ""
+msgstr "Tas viss ir daļa no openSUSE"
 
 msgid "The team that takes care of openSUSE infrastructure is called openSUSE...?"
-msgstr ""
+msgstr "Komandu, kas rūpējas par openSUSE infrastruktūru, sauc openSUSE...?"
 
 msgid "Heroes"
-msgstr ""
+msgstr "Heroes"
 
 msgid "Avengers"
-msgstr ""
+msgstr "Avengers"
 
 msgid "Thunderbolts"
-msgstr ""
+msgstr "Thunderbolts"
 
 msgid "Villains"
-msgstr ""
+msgstr "Villains"
 
 msgid "Windows 10 is out of support. What could you do with that laptop?"
-msgstr ""
+msgstr "Windows 10 vairs netiek atbalstīts. Ko varētu darīt ar to klēpjdatoru?"
 
 msgid "Install openSUSE on your laptop"
-msgstr ""
+msgstr "Instalēt openSUSE savā klēpjdatorā"
 
 msgid "Install openSUSE on your friend’s laptop"
-msgstr ""
+msgstr "Instalēt openSUSE drauga klēpjdatorā"
 
 msgid "Install openSUSE on your grandmother’s laptop"
-msgstr ""
+msgstr "Instalēt openSUSE vecmāmiņas klēpjdatorā"
 
 msgid "All of these are great ideas"
-msgstr ""
+msgstr "Visas šīs ir lieliskas idejas"
 
 msgid "A chameleon named Geeko"
-msgstr ""
+msgstr "Hameleons vārdā Geeko"
 
 msgid "A penguin named Tux"
-msgstr ""
+msgstr "Pingvīns vārdā Tux"
 
 msgid "A tumbleweed rolling in the desert"
-msgstr ""
+msgstr "Vējaslota, kas ripo pa tuksnesi"
 
 msgid "A lizard in sunglasses"
-msgstr ""
+msgstr "Ķirzaka saulesbrillēs"
 
 msgid "Why do people love openSUSE?"
-msgstr ""
+msgstr "Kāpēc cilvēkiem patīk openSUSE?"
 
 msgid "Stable Leap releases and fast-moving Tumbleweed updates"
-msgstr ""
+msgstr "Stabili Leap laidieni un ātri Tumbleweed atjauninājumi"
 
 msgid "Modern tools like Agama, Myrlyn, zypper, OBS, and openQA"
-msgstr ""
+msgstr "Mūsdienīgi rīki: Agama, Myrlyn, zypper, OBS un openQA"
 
 msgid "A friendly worldwide community that welcomes everyone"
-msgstr ""
+msgstr "Draudzīga pasaules mēroga kopiena, kas priecājas par ikvienu"
 
 msgid "All of these together"
-msgstr ""
+msgstr "Tas viss kopā"
 
 msgid "Where can you help translate openSUSE (and even this quiz)?"
-msgstr ""
+msgstr "Kur var palīdzēt tulkot openSUSE (un pat šo viktorīnu)?"
 
 msgid "Weblate at l10n.opensuse.org"
-msgstr ""
+msgstr "Weblate vietnē l10n.opensuse.org"
 
 msgid "By whispering translations into the chameleon’s ear"
-msgstr ""
+msgstr "Iečukstot tulkojumus hameleonam ausī"
 
 msgid "At Google Translate headquarters in a secret bunker"
-msgstr ""
+msgstr "Google Translate galvenajā mītnē slepenā bunkurā"
 
 msgid "By posting translations on random Reddit threads"
-msgstr ""
+msgstr "Publicējot tulkojumus nejaušos Reddit pavedienos"
 
 msgid "Where can you get help with openSUSE?"
-msgstr ""
+msgstr "Kur var saņemt palīdzību par openSUSE?"
 
 msgid "Ask your friend who uses Linux"
-msgstr ""
+msgstr "Pajautāt draugam, kurš lieto Linux"
 
 msgid "On many local Linux portals and websites"
-msgstr ""
+msgstr "Daudzos vietējos Linux portālos un vietnēs"
 
 msgid "Asia Summit Dragon"
-msgstr ""
+msgstr "Āzijas samita pūķis"
 
 msgid "Challenge the dragon of knowledge"
-msgstr ""
+msgstr "Izaiciniet zināšanu pūķi"
 
 msgid "In which city was the first openSUSE Asia Summit hosted?"
-msgstr ""
+msgstr "Kurā pilsētā notika pirmais openSUSE Asia Summit?"
 
 msgid "Taipei, Taiwan"
-msgstr ""
+msgstr "Taibei, Taivāna"
 
 msgid "Beijing, China"
-msgstr ""
+msgstr "Pekina, Ķīna"
 
 msgid "Jakarta, Indonesia"
-msgstr ""
+msgstr "Džakarta, Indonēzija"
 
 msgid "Tokyo, Japan"
-msgstr ""
+msgstr "Tokija, Japāna"
 
 msgid "When was openSUSE Asia Summit hosted in Tokyo, Japan?"
-msgstr ""
+msgstr "Kad openSUSE Asia Summit notika Tokijā, Japānā?"
 
 msgid "2022"
-msgstr ""
+msgstr "2022"
 
 msgid "2017 and 2024"
-msgstr ""
+msgstr "2017. un 2024. gadā"
 
 msgid "2018"
-msgstr ""
+msgstr "2018"
 
 msgid "Only 2024"
-msgstr ""
+msgstr "Tikai 2024. gadā"
 
 msgid "Which of the following cities has NEVER hosted the openSUSE Asia Summit?"
-msgstr ""
+msgstr "Kurā no šīm pilsētām openSUSE Asia Summit NEKAD nav noticis?"
 
 msgid "Denpasar"
-msgstr ""
+msgstr "Denpasara"
 
 msgid "Mumbai"
-msgstr ""
+msgstr "Mumbaja"
 
 msgid "Taipei"
-msgstr ""
+msgstr "Taibei"
 
 msgid "Faridabad"
-msgstr ""
+msgstr "Farīdābāda"
 
 msgid "The 2018 edition of openSUSE Asia Summit took place in which city?"
-msgstr ""
+msgstr "Kurā pilsētā 2018. gadā notika openSUSE Asia Summit?"
 
 msgid "Hong Kong"
-msgstr ""
+msgstr "Honkonga"
 
 msgid "Jakarta"
-msgstr ""
+msgstr "Džakarta"
 
 msgid "Tokyo"
-msgstr ""
+msgstr "Tokija"
 
 msgid "Which of the following countries has never hosted an openSUSE Asia Summit?"
-msgstr ""
+msgstr "Kurā no šīm valstīm openSUSE Asia Summit nekad nav noticis?"
 
 msgid "Vietnam"
-msgstr ""
+msgstr "Vjetnama"
 
 msgid "India"
-msgstr ""
+msgstr "Indija"
 
 msgid "Indonesia"
-msgstr ""
+msgstr "Indonēzija"
 
 msgid "Taiwan"
-msgstr ""
+msgstr "Taivāna"
 
 msgid "In 2016, the summit was hosted at Universitas Islam Indonesia. What city is that university located in?"
-msgstr ""
+msgstr "2016. gadā samits notika Universitas Islam Indonesia. Kurā pilsētā atrodas šī universitāte?"
 
 msgid "Yogyakarta"
-msgstr ""
+msgstr "Džokjakarta"
 
 msgid "Bandung"
-msgstr ""
+msgstr "Bandunga"
 
 msgid "Surabaya"
-msgstr ""
+msgstr "Surabaja"
 
 msgid "Where was the openSUSE Asia Summit held in 2019?"
-msgstr ""
+msgstr "Kur openSUSE Asia Summit notika 2019. gadā?"
 
 msgid "Seoul"
-msgstr ""
+msgstr "Seula"
 
 msgid "Denpasar (Bali)"
-msgstr ""
+msgstr "Denpasara (Bali)"
 
 msgid "The openSUSE Asia Summit 2020 and 2021 were held online. What was the main reason?"
-msgstr ""
+msgstr "2020. un 2021. gada openSUSE Asia Summit notika tiešsaistē. Kāds bija galvenais iemesls?"
 
 msgid "Budget cuts"
-msgstr ""
+msgstr "Budžeta samazināšana"
 
 msgid "Lack of organizers"
-msgstr ""
+msgstr "Organizatoru trūkums"
 
 msgid "COVID-19 pandemic"
-msgstr ""
+msgstr "COVID-19 pandēmija"
 
 msgid "Scheduling conflicts"
-msgstr ""
+msgstr "Grafiku nesaderība"
 
 msgid "Who typically designs the official logo for the openSUSE Asia Summit?"
-msgstr ""
+msgstr "Kas parasti veido openSUSE Asia Summit oficiālo logotipu?"
 
 msgid "Geenardo Da Vinci"
-msgstr ""
+msgstr "Geenardo Da Vinci"
 
 msgid "A professional graphic designer hired by the openSUSE Foundation"
-msgstr ""
+msgstr "openSUSE Foundation nolīgts profesionāls grafikas dizaineris"
 
 msgid "The community through an annual design contest"
-msgstr ""
+msgstr "Kopiena ikgadējā dizaina konkursā"
 
 msgid "The developers from the openSUSE infrastructure team"
-msgstr ""
+msgstr "openSUSE infrastruktūras komandas izstrādātāji"
 
 msgid "Which openSUSE Asia Summit had a red logo?"
-msgstr ""
+msgstr "Kuram openSUSE Asia Summit bija sarkans logotips?"
 
 msgid "2016 in Beijing"
-msgstr ""
+msgstr "2016. gada, Pekinā"
 
 msgid "2017 in Tokyo"
-msgstr ""
+msgstr "2017. gada, Tokijā"
 
 msgid "2018 in Taipei"
-msgstr ""
+msgstr "2018. gada, Taibei"
 
 msgid "2019 in Bali"
-msgstr ""
+msgstr "2019. gada, Bali"
 
 msgid "Which openSUSE Asia Summit used the openSUSE Quiz app for the first time?"
-msgstr ""
+msgstr "Kurā openSUSE Asia Summit pirmoreiz izmantoja openSUSE Quiz lietotni?"
 
 msgid "2025 in Faridabad"
-msgstr ""
+msgstr "2025. gada, Farīdābādā"
 
 msgid "2014 in Beijing"
-msgstr ""
+msgstr "2014. gada, Pekinā"
 
 msgid "The longest elevator trip to openSUSE Asia summit was in?"
-msgstr ""
+msgstr "Kur bija visilgākais brauciens ar liftu uz openSUSE Asia Summit?"
 
 msgid "Beijing"
-msgstr ""
+msgstr "Pekina"
 
 msgid "oSC Historian"
-msgstr ""
+msgstr "oSC vēsturnieks"
 
 msgid "Are you an openSUSE Conference Historian? Prove it!"
-msgstr ""
+msgstr "Vai esat openSUSE konferenču vēstures zinātājs? Pierādiet to!"
 
 msgid "In what year was the first-ever openSUSE Conference held?"
-msgstr ""
+msgstr "Kurā gadā notika pati pirmā openSUSE konference?"
 
 msgid "2006"
-msgstr ""
+msgstr "2006"
 
 msgid "2009"
-msgstr ""
+msgstr "2009"
 
 msgid "2012"
-msgstr ""
+msgstr "2012"
 
 msgid "2008"
-msgstr ""
+msgstr "2008"
 
 msgid "Who delivered the opening keynote 'Working in a virtual community' back in 2009?"
-msgstr ""
+msgstr "Kas 2009. gadā nolasīja atklāšanas runu „Working in a virtual community”?"
 
 msgid "Leslie Hawthorn from Google"
-msgstr ""
+msgstr "Leslie Hawthorn no Google"
 
 msgid "Gianugo Rabellino from the Apache Software Foundation"
-msgstr ""
+msgstr "Gianugo Rabellino no Apache Software Foundation"
 
 msgid "Joe 'Zonker' Brockmeier, openSUSE community manager"
-msgstr ""
+msgstr "Joe 'Zonker' Brockmeier, openSUSE kopienas vadītājs"
 
 msgid "Lenz Grimmer from MySQL"
-msgstr ""
+msgstr "Lenz Grimmer no MySQL"
 
 msgid "Which company owned and sponsored openSUSE Conference in 2009?"
-msgstr ""
+msgstr "Kuram uzņēmumam 2009. gadā piederēja openSUSE konference un kurš to sponsorēja?"
 
 msgid "Novell"
-msgstr ""
+msgstr "Novell"
 
 msgid "Micro Focus"
-msgstr ""
+msgstr "Micro Focus"
 
 msgid "Attachmate"
-msgstr ""
+msgstr "Attachmate"
 
 msgid "SUSE"
-msgstr ""
+msgstr "SUSE"
 
 msgid "Back to the present. Who delivered the opening keynote at the oSC 2024?"
-msgstr ""
+msgstr "Atpakaļ tagadnē. Kas nolasīja atklāšanas runu oSC 2024?"
 
 msgid "Rick Spencer"
-msgstr ""
+msgstr "Rick Spencer"
 
 msgid "Melissa Di Donato"
-msgstr ""
+msgstr "Melissa Di Donato"
 
 msgid "Mark Shuttleworth"
-msgstr ""
+msgstr "Mark Shuttleworth"
 
 msgid "Can you guess how many sessions are scheduled for oSC 2025?"
-msgstr ""
+msgstr "Vai varat uzminēt, cik sesiju ieplānots oSC 2025?"
 
 msgid "78 sessions"
-msgstr ""
+msgstr "78 sesijas"
 
 msgid "108 sessions"
-msgstr ""
+msgstr "108 sesijas"
 
 msgid "58 sessions"
-msgstr ""
+msgstr "58 sesijas"
 
 msgid "42.3 sessions"
-msgstr ""
+msgstr "42,3 sesijas"
 
 msgid "Which of these cities has NOT hosted an openSUSE Conference yet?"
-msgstr ""
+msgstr "Kurā no šīm pilsētām openSUSE konference vēl NAV notikusi?"
 
 msgid "Prague, Czech Republic"
-msgstr ""
+msgstr "Prāga, Čehija"
 
 msgid "The Hague, Netherlands"
-msgstr ""
+msgstr "Hāga, Nīderlande"
 
 msgid "Paris, France"
-msgstr ""
+msgstr "Parīze, Francija"
 
 msgid "Thessaloniki, Greece"
-msgstr ""
+msgstr "Saloniki, Grieķija"
 
 msgid "Where does the openSUSE Conference pre-party usually happen in Nuremberg?"
-msgstr ""
+msgstr "Kur Nirnbergā parasti notiek openSUSE konferences iesildīšanās ballīte?"
 
 msgid "At Kater Murr"
-msgstr ""
+msgstr "Kater Murr"
 
 msgid "At ZypperHaus"
-msgstr ""
+msgstr "ZypperHaus"
 
 msgid "In the SESU club run by SUSE interns at the local university"
-msgstr ""
+msgstr "SESU klubā, ko vietējā universitātē vada SUSE praktikanti"
 
 msgid "At the virtual /bar on meet.opensuse.org"
-msgstr ""
+msgstr "Virtuālajā /bar vietnē meet.opensuse.org"
 
 msgid "What unusual item has appeared as official openSUSE swag?"
-msgstr ""
+msgstr "Kāds neparasts priekšmets ir bijis oficiālais openSUSE suvenīrs?"
 
 msgid "openSUSE branded surströmming"
-msgstr ""
+msgstr "openSUSE zīmola surströmming"
 
 msgid "Geeko flavored toothpaste"
-msgstr ""
+msgstr "Zobu pasta ar Geeko garšu"
 
 msgid "openSUSE beer"
-msgstr ""
+msgstr "openSUSE alus"
 
 msgid "FIPS certified socks"
-msgstr ""
+msgstr "FIPS sertificētas zeķes"
 
 msgid "Our ex-Treasurer Andrew received enormous applause for a surprising 'creation' during his talk. What was it?"
-msgstr ""
+msgstr "Mūsu bijušais kasieris Andrew savā runā saņēma milzīgus aplausus par pārsteidzošu „radījumu”. Kas tas bija?"
 
 msgid "Dirty Dancing with Geeko"
-msgstr ""
+msgstr "„Netīrās dejas” kopā ar Geeko"
 
 msgid "Singing a Free Software song"
-msgstr ""
+msgstr "Brīvās programmatūras dziesmas dziedāšana"
 
 msgid "Playing the banjo"
-msgstr ""
+msgstr "Bandžo spēlēšana"
 
 msgid "Deep dived into open bugs wearing a swimsuit"
-msgstr ""
+msgstr "Dziļa ieniršana neatrisinātās kļūdās, ģērbtam peldkostīmā"
 
 msgid "What happened to the openSUSE Conference during 2020–2021?"
-msgstr ""
+msgstr "Kas notika ar openSUSE konferenci 2020.–2021. gadā?"
 
 msgid "It was held in orbit via SpaceX"
-msgstr ""
+msgstr "Tā notika orbītā ar SpaceX"
 
 msgid "It was virtual due to COVID-19"
-msgstr ""
+msgstr "COVID-19 dēļ tā bija virtuāla"
 
 msgid "It merged with Novel Digital"
-msgstr ""
+msgstr "Tā apvienojās ar Novel Digital"
 
 msgid "Canceled due to lack of pizza"
-msgstr ""
+msgstr "Atcelta picu trūkuma dēļ"
 
 msgid "The oSC 2016 Friday night party once went loooooooong because of a special live act. What made it unforgettable?"
-msgstr ""
+msgstr "oSC 2016 piektdienas vakara ballīte ieilga uz ļooooooti ilgu laiku īpašas uzstāšanās dēļ. Kas to padarīja neaizmirstamu?"
 
 msgid "The famous SUSE band rocked the Z-Bau"
-msgstr ""
+msgstr "Slavenā SUSE grupa satricināja Z-Bau"
 
 msgid "A surprise keynote by Linus Torvalds"
-msgstr ""
+msgstr "Linus Torvalds pārsteiguma uzstāšanās"
 
 msgid "A spontaneous YaST karaoke contest"
-msgstr ""
+msgstr "Spontāns YaST karaoke konkurss"
 
 msgid "An epic dance-off between Geeko mascots"
-msgstr ""
+msgstr "Episka Geeko talismanu deju divkauja"
 
 msgid "Since 2022 we do have an extra service available at oSC? What is it?"
-msgstr ""
+msgstr "Kopš 2022. gada oSC ir pieejams papildu pakalpojums. Kāds?"
 
 msgid "A machine for a tuna flavored popcorn"
-msgstr ""
+msgstr "Popkorna aparāts ar tunča garšu"
 
 msgid "A low wave radio station"
-msgstr ""
+msgstr "Garo viļņu radiostacija"
 
 msgid "An ambulance"
-msgstr ""
+msgstr "Ātrā palīdzība"
 
 msgid "Self-service beer tap"
-msgstr ""
+msgstr "Alus krāns pašapkalpošanās režīmā"
 
 msgid "s390x Expert"
-msgstr ""
+msgstr "s390x eksperts"
 
 msgid "A quiz for friends of mainframes and exotic architectures."
-msgstr ""
+msgstr "Viktorīna lieldatoru un eksotisku arhitektūru draugiem."
 
 msgid "What’s the difference between Big Endian and Little Endian?"
-msgstr ""
+msgstr "Ar ko atšķiras Big Endian un Little Endian?"
 
 msgid "It’s about byte ordering; s390x being Big Endian"
-msgstr ""
+msgstr "Ar baitu secību; s390x ir Big Endian"
 
 msgid "s390x are using only 31b, that’s why they’re called Little Endian"
-msgstr ""
+msgstr "s390x lieto tikai 31 bitu, tāpēc tos sauc par Little Endian"
 
 msgid "It’s about byte ordering; s390x being Little Endian"
-msgstr ""
+msgstr "Ar baitu secību; s390x ir Little Endian"
 
 msgid "It’s not used anymore, s390x are Bi-endianess"
-msgstr ""
+msgstr "To vairs nelieto, s390x ir Bi-endian"
 
 msgid "DASD is?"
-msgstr ""
+msgstr "Kas ir DASD?"
 
 msgid "A German word"
-msgstr ""
+msgstr "Vācu vārds"
 
 msgid "Swear word repeated often by s390x administrators"
-msgstr ""
+msgstr "Lamuvārds, ko bieži atkārto s390x administratori"
 
 msgid "A scsi disk"
-msgstr ""
+msgstr "scsi disks"
 
 msgid "Direct-access storage device"
-msgstr ""
+msgstr "Tiešpiekļuves krātuves ierīce"
 
 msgid "HMC is?"
-msgstr ""
+msgstr "Kas ir HMC?"
 
 msgid "Home mc, just a new friendlier Midnight Commander"
-msgstr ""
+msgstr "Home mc, vienkārši jauns, draudzīgāks Midnight Commander"
 
 msgid "The administration of mainframe machine through web interface"
-msgstr ""
+msgstr "Lieldatoru administrēšana tīmekļa saskarnē"
 
 msgid "A command for listing hardware network addresses."
-msgstr ""
+msgstr "Komanda, kas parāda aparatūras tīkla adrešu sarakstu."
 
 msgid "A hidden module control unit"
-msgstr ""
+msgstr "Paslēpta moduļa vadības bloks"
 
 msgid "z/VM is?"
-msgstr ""
+msgstr "Kas ir z/VM?"
 
 msgid "z/VM is operating system usually used as hypervisor"
-msgstr ""
+msgstr "z/VM ir operētājsistēma, ko parasti lieto kā hipervizoru"
 
 msgid "Virtual Machine on Z (meaning s390x)"
-msgstr ""
+msgstr "Virtuālā mašīna uz Z (tas ir, s390x)"
 
 msgid "Remote desktop viewer"
-msgstr ""
+msgstr "Attālās darbvirsmas skatītājs"
 
 msgid "Zombie Virtual Memory"
-msgstr ""
+msgstr "Zombiju virtuālā atmiņa"
 
 msgid "What does storage mean in the mainframe world?"
-msgstr ""
+msgstr "Ko lieldatoru pasaulē nozīmē „storage”?"
 
 msgid "Data storage (disks) counted in cylinders"
-msgstr ""
+msgstr "Datu krātuve (diski), ko skaita cilindros"
 
 msgid "A room where the mainframe is located"
-msgstr ""
+msgstr "Telpa, kurā atrodas lieldators"
 
 msgid "Memory (RAM)"
-msgstr ""
+msgstr "Atmiņa (RAM)"
 
 msgid "Compartment within a mainframe where the disks are located"
-msgstr ""
+msgstr "Lieldatora nodalījums, kurā atrodas diski"
 
 msgid "What is x3270?"
-msgstr ""
+msgstr "Kas ir x3270?"
 
 msgid "Special file encoding, which is a must for files on s390x"
-msgstr ""
+msgstr "Īpašs datņu kodējums, kas s390x datnēm ir obligāts"
 
 msgid "Terminal emulator for connection to a machine"
-msgstr ""
+msgstr "Termināļa emulators, ar ko savienoties ar datoru"
 
 msgid "Hexa code used as default admin password"
-msgstr ""
+msgstr "Heksadecimāls kods, ko lieto kā noklusējuma administratora paroli"
 
 msgid "None of these ridiculous choices"
-msgstr ""
+msgstr "Neviena no šīm smieklīgajām atbildēm"
 
 msgid "What does IPL 150 mean?"
-msgstr ""
+msgstr "Ko nozīmē IPL 150?"
 
 msgid "Give me additional 150MB of memory"
-msgstr ""
+msgstr "Dodiet man papildu 150 MB atmiņas"
 
 msgid "IP to my Linux machine"
-msgstr ""
+msgstr "IP adrese manam Linux datoram"
 
 msgid "Boot from disk 150."
-msgstr ""
+msgstr "Sāknēt no 150. diska."
 
 msgid "Install Python Libraries version 1.5.0"
-msgstr ""
+msgstr "Instalēt Python bibliotēku versiju 1.5.0"
 
 msgid "What is IFL?"
-msgstr ""
+msgstr "Kas ir IFL?"
 
 msgid "A filtration unit for cooling fluid"
-msgstr ""
+msgstr "Dzesēšanas šķidruma filtrēšanas iekārta"
 
 msgid "Made up word to confuse laptop users"
-msgstr ""
+msgstr "Izdomāts vārds, lai mulsinātu klēpjdatoru lietotājus"
 
 msgid "Integrated FLat circuit"
-msgstr ""
+msgstr "Integrated FLat circuit (integrēta plakana shēma)"
 
 msgid "A core to run Linux on mainframe"
-msgstr ""
+msgstr "Kodols Linux darbināšanai lieldatorā"
 
 msgid "What is cio_ignore?"
-msgstr ""
+msgstr "Kas ir cio_ignore?"
 
 msgid "A command masking visibility of devices"
-msgstr ""
+msgstr "Komanda, kas maskē ierīču redzamību"
 
 msgid "Ignore input/output data until the line is ready to receive"
-msgstr ""
+msgstr "Ignorēt ievades/izvades datus, līdz līnija ir gatava saņemt"
 
 msgid "It actually means ignore CIO"
-msgstr ""
+msgstr "Patiesībā tas nozīmē ignorēt CIO"
 
 msgid "A z/VM syslog filter"
-msgstr ""
+msgstr "z/VM syslog filtrs"
 
 msgid "What is the most used operating system on mainframes?"
-msgstr ""
+msgstr "Kuru operētājsistēmu lieldatoros lieto visvairāk?"
 
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 msgid "z/VM"
-msgstr ""
+msgstr "z/VM"
 
 msgid "z/OS"
-msgstr ""
+msgstr "z/OS"
 
 msgid "Do mainframes have any special AI capabilities?"
-msgstr ""
+msgstr "Vai lieldatoriem ir kādas īpašas MI iespējas?"
 
 msgid "Yes, latest models have Spyre accelerator."
-msgstr ""
+msgstr "Jā, jaunākajiem modeļiem ir Spyre paātrinātājs."
 
 msgid "No, it's too old technology."
-msgstr ""
+msgstr "Nē, tā ir pārāk veca tehnoloģija."
 
 msgid "Yes, but it can't be used on Linux."
-msgstr ""
+msgstr "Jā, bet tās nevar lietot Linux sistēmā."
 
 msgid "No, mainframes are not useful for running AI tasks."
-msgstr ""
+msgstr "Nē, lieldatori neder MI uzdevumu darbināšanai."
 
 msgid "Which of the following I/O devices is not used with mainframes?"
-msgstr ""
+msgstr "Kuru no šīm ievades/izvades ierīcēm nelieto kopā ar lieldatoriem?"
 
 msgid "Disks"
-msgstr ""
+msgstr "Diskus"
 
 msgid "Tape drives"
-msgstr ""
+msgstr "Lentes iekārtas"
 
 msgid "Network"
-msgstr ""
+msgstr "Tīklu"
 
 msgid "Bluetooth"
-msgstr ""
+msgstr "Bluetooth"
 
 msgid "What will be delivered together with a mainframe by IBM?"
-msgstr ""
+msgstr "Ko IBM piegādās kopā ar lieldatoru?"
 
 msgid "A necklet with IBM on it"
-msgstr ""
+msgstr "Kaklarotu ar uzrakstu IBM"
 
 msgid "Protective footwear"
-msgstr ""
+msgstr "Aizsargapavus"
 
 msgid "A sword for protection of the mainframe"
-msgstr ""
+msgstr "Zobenu lieldatora aizsardzībai"
 
 msgid "A white helmet with IBM on it"
-msgstr ""
+msgstr "Baltu ķiveri ar uzrakstu IBM"
 
 msgid "SLES 16 in Numbers"
-msgstr ""
+msgstr "SLES 16 skaitļos"
 
 msgid "For all geekos who like numbers. All numbers were taken on FCS date - Nov 4 2025 11:38."
-msgstr ""
+msgstr "Visiem geeko, kam patīk skaitļi. Visi skaitļi ņemti FCS dienā – 2025. gada 4. novembrī 11:38."
 
 msgid "How many languages are available for the SLES 16 documentation (not including UI translations)?"
-msgstr ""
+msgstr "Cik valodās pieejama SLES 16 dokumentācija (neskaitot saskarnes tulkojumus)?"
 
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgid "42"
-msgstr ""
+msgstr "42"
 
 msgid "Just one: German!"
-msgstr ""
+msgstr "Tikai vienā: vācu!"
 
 msgid "How many features have been reported against SLES + SAP 16.0? "
-msgstr ""
+msgstr "Cik funkciju pieprasījumu ir reģistrēts par SLES + SAP 16.0? "
 
 msgid "1099"
-msgstr ""
+msgstr "1099"
 
 msgid "404 – features not found"
-msgstr ""
+msgstr "404 – funkcijas nav atrastas"
 
 msgid "9999 – we lost count"
-msgstr ""
+msgstr "9999 – mums pazuda skaits"
 
 msgid "How many of those features were resolved in 16.0?"
-msgstr ""
+msgstr "Cik no šiem pieprasījumiem atrisināts versijā 16.0?"
 
 msgid "798"
-msgstr ""
+msgstr "798"
 
 msgid "789"
-msgstr ""
+msgstr "789"
 
 msgid "123"
-msgstr ""
+msgstr "123"
 
 msgid "666"
-msgstr ""
+msgstr "666"
 
 msgid "When does LTS Support for SLES 16.0?"
-msgstr ""
+msgstr "Kad beidzas SLES 16.0 LTS atbalsts?"
 
 msgid "2030"
-msgstr ""
+msgstr "2030"
 
 msgid "Never – it’s eternal like systemd"
-msgstr ""
+msgstr "Nekad – tas ir mūžīgs kā systemd"
 
 msgid "2029"
-msgstr ""
+msgstr "2029"
 
 msgid "2032"
-msgstr ""
+msgstr "2032"
 
 msgid "How many valid bugs were resolved in SLES 16.0?"
-msgstr ""
+msgstr "Cik derīgu kļūdu atrisināts versijā SLES 16.0?"
 
 msgid "999"
-msgstr ""
+msgstr "999"
 
 msgid "0, because it’s perfect"
-msgstr ""
+msgstr "0, jo tā ir ideāla"
 
 msgid "Too many to fit in Bugzilla"
-msgstr ""
+msgstr "Tik daudz, ka neietilpst Bugzilla"
 
 msgid "How many open P1 bugs are currently tracked for SLES + SAP 16.0?"
-msgstr ""
+msgstr "Cik neatrisinātu P1 kļūdu pašlaik reģistrēts par SLES + SAP 16.0?"
 
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgid "1 – we’re almost there!"
-msgstr ""
+msgstr "1 – mēs jau gandrīz esam galā!"
 
 msgid "0, No P1 shall pass RC!"
-msgstr ""
+msgstr "0, neviena P1 netiks garām RC!"
 
 msgid "When can we expect SLES 16.1 to be released?"
-msgstr ""
+msgstr "Kad gaidāms SLES 16.1 laidiens?"
 
 msgid "November 3rd 2026"
-msgstr ""
+msgstr "2026. gada 3. novembrī"
 
 msgid "June 16th, 2026"
-msgstr ""
+msgstr "2026. gada 16. jūnijā"
 
 msgid "4th of July 2026"
-msgstr ""
+msgstr "2026. gada 4. jūlijā"
 
 msgid "30th February 2026"
-msgstr ""
+msgstr "2026. gada 30. februārī"
 
 msgid "Which slfo git branch corresponds to SLES 16.0 maintenance updates?"
-msgstr ""
+msgstr "Kurš slfo git zars atbilst SLES 16.0 uzturēšanas atjauninājumiem?"
 
 msgid "slfo-1.2 "
-msgstr ""
+msgstr "slfo-1.2 "
 
 msgid "devel branch in src.opensuse.org/pool"
-msgstr ""
+msgstr "devel zars repozitorijā src.opensuse.org/pool"
 
 msgid "slfo-main"
-msgstr ""
+msgstr "slfo-main"
 
 msgid "slfo-1.0"
-msgstr ""
+msgstr "slfo-1.0"
 
 msgid "How many shipped packages in SLES 16.0 have no assigned maintainer?"
-msgstr ""
+msgstr "Cik SLES 16.0 piegādāto pakotņu nav piešķirta uzturētāja?"
 
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgid "Thousands of packages in coldpool"
-msgstr ""
+msgstr "Tūkstošiem pakotņu coldpool krājumā"
 
 msgid "All of them. Maintainers are overrated"
-msgstr ""
+msgstr "Visām. Uzturētāji ir pārvērtēti"
 
 msgid "What is the current system Python version in SLES 16.0 (expected to stay until 16.3)?"
-msgstr ""
+msgstr "Kāda ir pašreizējā sistēmas Python versija SLES 16.0 (paredzēts, ka tā paliks līdz 16.3)?"
 
 msgid "python-3.13"
-msgstr ""
+msgstr "python-3.13"
 
 msgid "python-2.7"
-msgstr ""
+msgstr "python-2.7"
 
 msgid "python-3.11"
-msgstr ""
+msgstr "python-3.11"
 
 msgid "python-3.6"
-msgstr ""
+msgstr "python-3.6"
 
 msgid "Ruby was a tough challenge in SLES 15.0. What is the Ruby version in SLES 16.0?"
-msgstr ""
+msgstr "Ruby sagādāja grūtības SLES 15.0. Kāda ir Ruby versija SLES 16.0?"
 
 msgid "ruby-3.4"
-msgstr ""
+msgstr "ruby-3.4"
 
 msgid "ruby-2.7 LTS"
-msgstr ""
+msgstr "ruby-2.7 LTS"
 
 msgid "ruby-3.1"
-msgstr ""
+msgstr "ruby-3.1"
 
 msgid "ruby-3.2"
-msgstr ""
+msgstr "ruby-3.2"
 
 msgid "How many tests are currently in openQA for SLES 16.0 (GA)?"
-msgstr ""
+msgstr "Cik testu pašlaik ir openQA sistēmā SLES 16.0 (GA) versijai?"
 
 msgid "None. We solely rely on testing in production."
-msgstr ""
+msgstr "Neviena. Paļaujamies tikai uz testēšanu ražošanas vidē."
 
 msgid "1999"
-msgstr ""
+msgstr "1999"
 
 msgid "9999"
-msgstr ""
+msgstr "9999"
 
 msgid "Who is the Release Manager Lead for SLES 16.1?"
-msgstr ""
+msgstr "Kas ir SLES 16.1 galvenais laidienu vadītājs?"
 
 msgid "Radoslav Tsvetkov"
-msgstr ""
+msgstr "Radoslav Tsvetkov"
 
 msgid "Libor Miksik"
-msgstr ""
+msgstr "Libor Miksik"
 
 msgid "Daniela Giri"
-msgstr ""
+msgstr "Daniela Giri"
 
 msgid "Prokop Vlasin"
-msgstr ""
+msgstr "Prokop Vlasin"
 
 msgid "What component managed to survive its own death in SLES 16?"
-msgstr ""
+msgstr "Kurai komponentei SLES 16 izdevās pārdzīvot pašai savu nāvi?"
 
 msgid "Desktop"
-msgstr ""
+msgstr "Darbvirsmai"
 
 msgid "System Management"
-msgstr ""
+msgstr "Sistēmas pārvaldībai"
 
 msgid "Installer"
-msgstr ""
+msgstr "Instalētājam"
 
 msgid "Migration tool"
-msgstr ""
+msgstr "Migrācijas rīkam"
 
 msgid "SUSE Story"
-msgstr ""
+msgstr "SUSE stāsts"
 
 msgid "Discover SUSE, one click at a time."
-msgstr ""
+msgstr "Iepazīstiet SUSE pa vienam klikšķim."
 
 msgid "What is SUSE’s business?"
-msgstr ""
+msgstr "Ar ko nodarbojas SUSE?"
 
 msgid "Providing Enterprise Linux solutions for mission-critical systems"
-msgstr ""
+msgstr "Nodrošina uzņēmumu Linux risinājumus kritiski svarīgām sistēmām"
 
 msgid "Delivering modern container and VM management with Rancher and Harvester"
-msgstr ""
+msgstr "Piedāvā mūsdienīgu konteineru un VM pārvaldību ar Rancher un Harvester"
 
 msgid "Securing cloud-native workloads with NeuVector"
-msgstr ""
+msgstr "Aizsargā mākonim veidotas darba slodzes ar NeuVector"
 
 msgid "What does the acronym SUSE stand for?"
-msgstr ""
+msgstr "Ko nozīmē saīsinājums SUSE?"
 
 msgid "Software- und System-Entwicklung (Software and Systems Development)"
-msgstr ""
+msgstr "Software- und System-Entwicklung (programmatūras un sistēmu izstrāde)"
 
 msgid "Super User Space Explorer"
-msgstr ""
+msgstr "Super User Space Explorer (superlietotāja telpas pētnieks)"
 
 msgid "Silly Unix Shell Enthusiasts"
-msgstr ""
+msgstr "Silly Unix Shell Enthusiasts (muļķīgie Unix čaulas entuziasti)"
 
 msgid "System Upgrade & Security Engine"
-msgstr ""
+msgstr "System Upgrade & Security Engine (sistēmas jaunināšanas un drošības dzinējs)"
 
 msgid "How many employees does SUSE have worldwide?"
-msgstr ""
+msgstr "Cik darbinieku ir SUSE visā pasaulē?"
 
 msgid "Around 500"
-msgstr ""
+msgstr "Ap 500"
 
 msgid "Around 1,200"
-msgstr ""
+msgstr "Ap 1200"
 
 msgid "Around 2,500"
-msgstr ""
+msgstr "Ap 2500"
 
 msgid "Around 10,000"
-msgstr ""
+msgstr "Ap 10 000"
 
 msgid "SUSECON 2026 is coming in April! Which city will host the largest SUSE conference?"
-msgstr ""
+msgstr "SUSECON 2026 gaidāms aprīlī! Kurā pilsētā notiks lielākā SUSE konference?"
 
 msgid "Prague"
-msgstr ""
+msgstr "Prāgā"
 
 msgid "Cupertino"
-msgstr ""
+msgstr "Kupertīno"
 
 msgid "Redmont"
-msgstr ""
+msgstr "Redmontā"
 
 msgid "Raleigh"
-msgstr ""
+msgstr "Roli"
 
 msgid "Which of the following is true about the SUSE Logo?"
-msgstr ""
+msgstr "Kurš no šiem apgalvojumiem par SUSE logotipu ir patiess?"
 
 msgid "Hubert Mantel, one of the founders, asked a friend to design the logo, and everyone except him actually liked it."
-msgstr ""
+msgstr "Viens no dibinātājiem, Hubert Mantel, palūdza draugam izveidot logotipu, un tas patika visiem, izņemot viņu pašu."
 
 msgid "We got much better in drawing chameleons. The current logo is the 6th generation since the first one in 1996"
-msgstr ""
+msgstr "Hameleonus tagad zīmējam daudz labāk. Pašreizējais logotips ir jau 6. paaudze kopš pirmā 1996. gadā"
 
 msgid "The SUSE logo represents flexibility and adaptability, just like the chameleon"
-msgstr ""
+msgstr "SUSE logotips simbolizē elastību un pielāgošanos – tieši kā hameleons"
 
 msgid "When was the first version of SUSE Linux released?"
-msgstr ""
+msgstr "Kad iznāca pirmā SUSE Linux versija?"
 
 msgid "1989"
-msgstr ""
+msgstr "1989"
 
 msgid "1991"
-msgstr ""
+msgstr "1991"
 
 msgid "1994"
-msgstr ""
+msgstr "1994"
 
 msgid "2014"
-msgstr ""
+msgstr "2014"
 
 msgid "What is Rancher primarily used for?"
-msgstr ""
+msgstr "Kam galvenokārt lieto Rancher?"
 
 msgid "Managing and scaling Kubernetes clusters"
-msgstr ""
+msgstr "Kubernetes klasteru pārvaldībai un mērogošanai"
 
 msgid "Herding virtual cows in the cloud"
-msgstr ""
+msgstr "Virtuālo govju ganīšanai mākonī"
 
 msgid "Automating SUSE Linux installations only"
-msgstr ""
+msgstr "Tikai SUSE Linux instalēšanas automatizēšanai"
 
 msgid "Playing old-school ranch simulation games"
-msgstr ""
+msgstr "Vecās skolas rančo simulācijas spēļu spēlēšanai"
 
 msgid "What does NeuVector focus on?"
-msgstr ""
+msgstr "Kam pievēršas NeuVector?"
 
 msgid "Cloud-native container security"
-msgstr ""
+msgstr "Mākonim veidotu konteineru drošībai"
 
 msgid "Making networking faster on Linux desktops"
-msgstr ""
+msgstr "Tīkla paātrināšanai Linux darbvirsmās"
 
 msgid "Automating package builds"
-msgstr ""
+msgstr "Pakotņu būvēšanas automatizēšanai"
 
 msgid "Coloring the chameleon logo green"
-msgstr ""
+msgstr "Hameleona logotipa krāsošanai zaļā krāsā"
 
 msgid "What is SUSE Harvester?"
-msgstr ""
+msgstr "Kas ir SUSE Harvester?"
 
 msgid "A virtualization platform that lets you easily create, migrate, back up, and restore VMs on bare metal servers"
-msgstr ""
+msgstr "Virtualizācijas platforma, kurā viegli veidot, migrēt, dublēt un atjaunot VM fiziskos serveros"
 
 msgid "A system built on Kubernetes that uses KubeVirt for virtualization, Longhorn for storage, and supports running containers alongside VMs"
-msgstr ""
+msgstr "Uz Kubernetes būvēta sistēma, kas virtualizācijai izmanto KubeVirt, krātuvei – Longhorn un līdzās VM spēj darbināt konteinerus"
 
 msgid "A solution that integrates with Rancher, combining container and VM management with networking and observability"
-msgstr ""
+msgstr "Risinājums, kas integrējas ar Rancher un apvieno konteineru un VM pārvaldību ar tīklošanu un novērojamību"
 
 msgid "A community project sponsored by SUSE"
-msgstr ""
+msgstr "SUSE sponsorēts kopienas projekts"
 
 msgid "More than just one community Linux distribution"
-msgstr ""
+msgstr "Vairāk nekā tikai viens kopienas Linux distributīvs"
 
 msgid "An amazing place to develop projects with tools like openQA, Open Build Service, and a welcoming community"
-msgstr ""
+msgstr "Lieliska vieta, kur attīstīt projektus ar tādiem rīkiem kā openQA un Open Build Service un viesmīlīgu kopienu"
 
 msgid "What are SUSE BCI (Base Container Images) known for?"
-msgstr ""
+msgstr "Ar ko ir pazīstami SUSE BCI (Base Container Images)?"
 
 msgid "Being bloated with unnecessary packages"
-msgstr ""
+msgstr "Ar to, ka ir piebāzti ar liekām pakotnēm"
 
 msgid "Only working on SUSE Linux Enterprise Server"
-msgstr ""
+msgstr "Ar to, ka darbojas tikai SUSE Linux Enterprise Server"
 
 msgid "For offering truly open, flexible, and secure images based on SUSE Linux Enterprise"
-msgstr ""
+msgstr "Ar patiesi atvērtiem, elastīgiem un drošiem tēliem, kuru pamatā ir SUSE Linux Enterprise"
 
 msgid "Standing for 'Big Chameleon Initiative'"
-msgstr ""
+msgstr "Ar to, ka saīsinājums nozīmē „Big Chameleon Initiative” (lielā hameleonu iniciatīva)"
 
 msgid "SUSE x openSSL"
-msgstr ""
+msgstr "SUSE x openSSL"
 
 msgid "When SUSE meets openSSL, surprises await."
-msgstr ""
+msgstr "Kad SUSE satiekas ar openSSL, gaidāmi pārsteigumi."
 
 msgid "How many SUSE products use OpenSSL?"
-msgstr ""
+msgstr "Cik SUSE produktu izmanto OpenSSL?"
 
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgid "How many SUSE engineers are actively working on OpenSSL?"
-msgstr ""
+msgstr "Cik SUSE inženieru aktīvi strādā pie OpenSSL?"
 
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgid "42.3"
-msgstr ""
+msgstr "42.3"
 
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgid "Enabling FIPS mode on a SUSE system can have which of the following side effects?"
-msgstr ""
+msgstr "Kāda blakusietekme var būt FIPS režīma ieslēgšanai SUSE sistēmā?"
 
 msgid "It allows all cryptographic algorithms, including insecure ones."
-msgstr ""
+msgstr "Tas atļauj visus kriptogrāfijas algoritmus, arī nedrošos."
 
 msgid "It restricts the use of cryptography to only FIPS-validated algorithms and binaries."
-msgstr ""
+msgstr "Tas ļauj kriptogrāfijā lietot tikai FIPS apstiprinātus algoritmus un binārās datnes."
 
 msgid "It has no impact on system performance or compatibility."
-msgstr ""
+msgstr "Tas neietekmē ne sistēmas veiktspēju, ne saderību."
 
 msgid "You start smiling like 'Hide the Pain Harold' meme guy."
-msgstr ""
+msgstr "Jūs sākat smaidīt kā vīrs no mēmes „Hide the Pain Harold”."
 
 msgid "From where will SUSE engineers in Brno, Czechia participate in SUSE Hackweek 25?"
-msgstr ""
+msgstr "No kurienes SUSE inženieri Brno, Čehijā, piedalīsies SUSE Hackweek 25?"
 
 msgid "The OpenSSL office"
-msgstr ""
+msgstr "No OpenSSL biroja"
 
 msgid "Starbucks"
-msgstr ""
+msgstr "No Starbucks"
 
 msgid "Red Hat office"
-msgstr ""
+msgstr "No Red Hat biroja"
 
 msgid "Vaňkovka shopping gallery"
-msgstr ""
+msgstr "No tirdzniecības centra Vaňkovka"
 
 msgid "Why does SUSE invest in OpenSSL?"
-msgstr ""
+msgstr "Kāpēc SUSE iegulda OpenSSL attīstībā?"
 
 msgid "To contribute back to the community SUSE and many others relies on"
-msgstr ""
+msgstr "Lai dotu savu artavu kopienai, uz ko paļaujas SUSE un daudzi citi"
 
 msgid "To make chameleons browse the web safely"
-msgstr ""
+msgstr "Lai hameleoni varētu droši pārlūkot tīmekli"
 
 msgid "To win a race against penguins"
-msgstr ""
+msgstr "Lai uzvarētu sacensībās ar pingvīniem"
 
 msgid "To shorten Linux kernel boot times"
-msgstr ""
+msgstr "Lai saīsinātu Linux kodola sāknēšanas laiku"
 
 msgid "SUSE engineers contribute to OpenSSL by"
-msgstr ""
+msgstr "Kā SUSE inženieri palīdz attīstīt OpenSSL?"
 
 msgid "Active development and code reviews"
-msgstr ""
+msgstr "Aktīvi izstrādājot un pārskatot kodu"
 
 msgid "Contributing fixes and new features"
-msgstr ""
+msgstr "Sniedzot labojumus un jaunas iespējas"
 
 msgid "Running enterprise-grade testing with tools like openQA"
-msgstr ""
+msgstr "Veicot uzņēmumu līmeņa testēšanu ar tādiem rīkiem kā openQA"
 
 msgid "What role does OpenSSL play in SUSE Linux Enterprise?"
-msgstr ""
+msgstr "Kāda loma OpenSSL ir SUSE Linux Enterprise sistēmā?"
 
 msgid "It secures communication and cryptographic operations"
-msgstr ""
+msgstr "Tā aizsargā saziņu un kriptogrāfijas darbības"
 
 msgid "It only adds fancy wallpapers"
-msgstr ""
+msgstr "Tā tikai pievieno greznus fona attēlus"
 
 msgid "It makes Open Build Service run faster"
-msgstr ""
+msgstr "Tā paātrina Open Build Service"
 
 msgid "It manages Rancher clusters"
-msgstr ""
+msgstr "Tā pārvalda Rancher klasterus"
 
 msgid "Why is FIPS certification in OpenSSL important for SUSE?"
-msgstr ""
+msgstr "Kāpēc OpenSSL FIPS sertifikācija ir svarīga SUSE?"
 
 msgid "It allows SUSE customers in regulated industries to meet strict security standards"
-msgstr ""
+msgstr "Tā ļauj SUSE klientiem regulētās nozarēs izpildīt stingrus drošības standartus"
 
 msgid "It makes the chameleon change colors faster"
-msgstr ""
+msgstr "Tā liek hameleonam ātrāk mainīt krāsu"
 
 msgid "It guarantees free coffee for certified systems"
-msgstr ""
+msgstr "Tā garantē bezmaksas kafiju sertificētām sistēmām"
 
 msgid "It is only useful for retro Linux distributions"
-msgstr ""
+msgstr "Tā noder tikai retro Linux distributīviem"
 
 msgid "The Ultimate YaST Challenge"
-msgstr ""
+msgstr "Lielais YaST izaicinājums"
 
 msgid "Think you know YaST? Think again."
-msgstr ""
+msgstr "Domājat, ka pazīstat YaST? Padomājiet vēlreiz."
 
 msgid "How many YaST2 translation packages are there in Tumbleweed?"
-msgstr ""
+msgstr "Cik YaST2 tulkojumu pakotņu ir Tumbleweed?"
 
 msgid "about 25"
-msgstr ""
+msgstr "aptuveni 25"
 
 msgid "about 40"
-msgstr ""
+msgstr "aptuveni 40"
 
 msgid "about 60"
-msgstr ""
+msgstr "aptuveni 60"
 
 msgid "about 80"
-msgstr ""
+msgstr "aptuveni 80"
 
 msgid "How many YaST2 packages (without translation packages) are there in Tumbleweed?"
-msgstr ""
+msgstr "Cik YaST2 pakotņu (bez tulkojumu pakotnēm) ir Tumbleweed?"
 
 msgid "about 30"
-msgstr ""
+msgstr "aptuveni 30"
 
 msgid "about 50"
-msgstr ""
+msgstr "aptuveni 50"
 
 msgid "about 100"
-msgstr ""
+msgstr "aptuveni 100"
 
 msgid "about 150"
-msgstr ""
+msgstr "aptuveni 150"
 
 msgid "When was the first YaST2 released?"
-msgstr ""
+msgstr "Kad iznāca pirmais YaST2?"
 
 msgid "2002"
-msgstr ""
+msgstr "2002"
 
 msgid "2004"
-msgstr ""
+msgstr "2004"
 
 msgid "When did YaST2 reach the German legal drinking age?"
-msgstr ""
+msgstr "Kad YaST2 sasniedza vecumu, kurā Vācijā likumīgi drīkst lietot alkoholu?"
 
 msgid "2010"
-msgstr ""
+msgstr "2010"
 
 msgid "2015"
-msgstr ""
+msgstr "2015"
 
 msgid "2021"
-msgstr ""
+msgstr "2021"
 
 msgid "2024"
-msgstr ""
+msgstr "2024"
 
 msgid "What happens when you press the F2 key in yast2 sw_single (Qt)?"
-msgstr ""
+msgstr "Kas notiek, ja logā yast2 sw_single (Qt) nospiež taustiņu F2?"
 
 msgid "You get the \"Patches\" view"
-msgstr ""
+msgstr "Atveras skats „Ielāpi”"
 
 msgid "It crashes"
-msgstr ""
+msgstr "Tas avarē"
 
 msgid "It installs a random package"
-msgstr ""
+msgstr "Tas instalē nejaušu pakotni"
 
 msgid "The Mogwai get hungry"
-msgstr ""
+msgstr "Mogvajs kļūst izsalcis"
 
 msgid "How can you get an xterm in a YaST2 installation?"
-msgstr ""
+msgstr "Kā YaST2 instalēšanas laikā atvērt xterm?"
 
 msgid "you can't"
-msgstr ""
+msgstr "nekā"
 
 msgid "you click the Geeko icon on the top left 7 times"
-msgstr ""
+msgstr "7 reizes noklikšķināt uz Geeko ikonas augšējā kreisajā stūrī"
 
 msgid "Ctrl-Shift-Alt-X"
-msgstr ""
+msgstr "Ctrl-Shift-Alt-X"
 
 msgid "you speak clearly \"xterm\" into the microphone (laptops only)"
-msgstr ""
+msgstr "skaidri pateikt „xterm” mikrofonā (tikai klēpjdatoros)"
 
 msgid "Can you inspect the widget hierarchy of a YaST2 window while it is running?"
-msgstr ""
+msgstr "Vai var apskatīt YaST2 loga logrīku hierarhiju, kamēr tas darbojas?"
 
 msgid "Yes, click the page heading 7 times"
-msgstr ""
+msgstr "Jā, 7 reizes noklikšķinot uz lapas virsraksta"
 
 msgid "Yes, middle-click any widget"
-msgstr ""
+msgstr "Jā, ar vidējo pogu noklikšķinot uz jebkura logrīka"
 
 msgid "Yes, use Ctrl-Shift-Alt-Y"
-msgstr ""
+msgstr "Jā, ar Ctrl-Shift-Alt-Y"
 
 msgid "No - use the source, Luke"
-msgstr ""
+msgstr "Nē – lieto pirmkodu, Lūk"
 
 msgid "What happens if you right-click a button in YaST2?"
-msgstr ""
+msgstr "Kas notiek, ja YaST2 ar labo pogu noklikšķina uz pogas?"
 
 msgid "It opens the button's context menu"
-msgstr ""
+msgstr "Atveras pogas konteksta izvēlne"
 
 msgid "It resets the page to defaults"
-msgstr ""
+msgstr "Lapa tiek atiestatīta uz noklusējumu"
 
 msgid "It asks if you want to switch the mouse to left-handed mode"
-msgstr ""
+msgstr "Tiek jautāts, vai pārslēgt peli kreiļu režīmā"
 
 msgid "It switches to the dark widget theme or back"
-msgstr ""
+msgstr "Ieslēdzas vai izslēdzas tumšais logrīku motīvs"
 
 msgid "Can the YaST (Qt) color palette be changed for visually impaired users?"
-msgstr ""
+msgstr "Vai YaST (Qt) krāsu paleti var mainīt lietotājiem ar redzes traucējumiem?"
 
 msgid "No"
-msgstr ""
+msgstr "Nē"
 
 msgid "Yes, click the sun/moon icon"
-msgstr ""
+msgstr "Jā, noklikšķinot uz saules/mēness ikonas"
 
 msgid "Yes, use Shift-F3"
-msgstr ""
+msgstr "Jā, ar Shift-F3"
 
 msgid "Yes, right-click the \"Help\" button"
-msgstr ""
+msgstr "Jā, ar labo pogu noklikšķinot uz pogas „Palīdzība”"
 
 msgid "Zypper Jedi"
-msgstr ""
+msgstr "Zypper džedajs"
 
 msgid "Fun and obscure facts about Zypper, openSUSE's package manager"
-msgstr ""
+msgstr "Jautri un maz zināmi fakti par Zypper, openSUSE pakotņu pārvaldnieku"
 
 msgid "What is the name of the library used by the default openSUSE package manager?"
-msgstr ""
+msgstr "Kā sauc bibliotēku, ko izmanto openSUSE noklusējuma pakotņu pārvaldnieks?"
 
 msgid "libzypp"
-msgstr ""
+msgstr "libzypp"
 
 msgid "libdnf"
-msgstr ""
+msgstr "libdnf"
 
 msgid "libapt"
-msgstr ""
+msgstr "libapt"
 
 msgid "libsuse"
-msgstr ""
+msgstr "libsuse"
 
 msgid "openSUSE uses libzypp as the backend library for its package manager, Zypper. It's known for powerful dependency resolution and support for delta RPMs."
-msgstr ""
+msgstr "openSUSE izmanto libzypp kā sava pakotņu pārvaldnieka Zypper aizmugursistēmas bibliotēku. Tā ir pazīstama ar jaudīgu atkarību atrisināšanu un delta RPM atbalstu."
 
 msgid "Where was Zypper respective libzypp first introduced?"
-msgstr ""
+msgstr "Kur pirmo reizi parādījās Zypper jeb libzypp?"
 
 msgid "In SuSE Linux 7.1 (2001)"
-msgstr ""
+msgstr "SuSE Linux 7.1 (2001)"
 
 msgid "In SUSE Linux 10.1 (2006)"
-msgstr ""
+msgstr "SUSE Linux 10.1 (2006)"
 
 msgid "As part of openSUSE Leap 42.3 magical release (2017)"
-msgstr ""
+msgstr "openSUSE Leap 42.3 maģiskajā laidienā (2017)"
 
 msgid "It was there since the beginning. S.u.S.E. Linux 1.0 (1994)"
-msgstr ""
+msgstr "Tas bija jau pašā sākumā. S.u.S.E. Linux 1.0 (1994)"
 
 msgid "What does 'zypper refs' do?"
-msgstr ""
+msgstr "Ko dara „zypper refs”?"
 
 msgid "Refreshes all repositories"
-msgstr ""
+msgstr "Atsvaidzina visus repozitorijus"
 
 msgid "Lists orphaned packages"
-msgstr ""
+msgstr "Parāda pamesto pakotņu sarakstu"
 
 msgid "Lists soft package locks"
-msgstr ""
+msgstr "Parāda mīksto pakotņu slēgumu sarakstu"
 
 msgid "Refreshes defined repository index services."
-msgstr ""
+msgstr "Atsvaidzina definētos repozitoriju indeksa pakalpojumus."
 
 msgid "What does RIS (Repository Index Service) actually do in openSUSE?"
-msgstr ""
+msgstr "Ko openSUSE sistēmā īsti dara RIS (Repository Index Service)?"
 
 msgid "Allows centralized and flexible repository management. openSUSE uses it to generate .repo files from rpm-managed repoindex.xml"
-msgstr ""
+msgstr "Ļauj centralizēti un elastīgi pārvaldīt repozitorijus. openSUSE to izmanto, lai no rpm pārvaldītā repoindex.xml ģenerētu .repo datnes"
 
 msgid "It injects RPMs into your system while you're not looking."
-msgstr ""
+msgstr "Tas ievada RPM pakotnes sistēmā, kamēr jūs neskatāties."
 
 msgid "It schedules all recursive installs to happen only during coffee breaks."
-msgstr ""
+msgstr "Tas visas rekursīvās instalācijas ieplāno tikai kafijas pauzēs."
 
 msgid "It just exists to confuse people with too many acronyms."
-msgstr ""
+msgstr "Tas pastāv tikai, lai mulsinātu cilvēkus ar pārāk daudziem saīsinājumiem."
 
 msgid "What does the Zypper command 'zypper dup' do?"
-msgstr ""
+msgstr "Ko dara Zypper komanda „zypper dup”?"
 
 msgid "Deletes unused packages"
-msgstr ""
+msgstr "Dzēš nelietotās pakotnes"
 
 msgid "Performs a distribution upgrade"
-msgstr ""
+msgstr "Veic distributīva jaunināšanu"
 
 msgid "Downloads all updates in background"
-msgstr ""
+msgstr "Fonā lejupielādē visus atjauninājumus"
 
 msgid "Displays user preferences"
-msgstr ""
+msgstr "Parāda lietotāja iestatījumus"
 
 msgid "Which Zypper command enables parallel package downloads?"
-msgstr ""
+msgstr "Kura Zypper komanda ieslēdz paralēlu pakotņu lejupielādi?"
 
 msgid "zypper --fast"
-msgstr ""
+msgstr "zypper --fast"
 
 msgid "zypper -p"
-msgstr ""
+msgstr "zypper -p"
 
 msgid "The latest zypper uses parallel downloads by default"
-msgstr ""
+msgstr "Jaunākais zypper paralēlu lejupielādi lieto pēc noklusējuma"
 
 msgid "zypper turbo"
-msgstr ""
+msgstr "zypper turbo"
 
 msgid "Which file is the main configuration file for Zypper?"
-msgstr ""
+msgstr "Kura ir galvenā Zypper konfigurācijas datne?"
 
 msgid "/etc/zypp/zypp.conf"
-msgstr ""
+msgstr "/etc/zypp/zypp.conf"
 
 msgid "/etc/zypperrc"
-msgstr ""
+msgstr "/etc/zypperrc"
 
 msgid "/etc/package.conf"
-msgstr ""
+msgstr "/etc/package.conf"
 
 msgid "/usr/lib/zypper/config"
-msgstr ""
+msgstr "/usr/lib/zypper/config"
 
 msgid "Which of the following Zypper commands will clean all cached packages?"
-msgstr ""
+msgstr "Kura no šīm Zypper komandām notīra visas kešatmiņā glabātās pakotnes?"
 
 msgid "zypper refresh --clean"
-msgstr ""
+msgstr "zypper refresh --clean"
 
 msgid "zypper clean --all"
-msgstr ""
+msgstr "zypper clean --all"
 
 msgid "zypper purge-cache"
-msgstr ""
+msgstr "zypper purge-cache"
 
 msgid "zypper remove-cache"
-msgstr ""
+msgstr "zypper remove-cache"
 
 msgid "Zypper can install patterns. What is a pattern in Zypper terms?"
-msgstr ""
+msgstr "Zypper var instalēt šablonus. Kas Zypper izpratnē ir šablons?"
 
 msgid "A regex for matching package names"
-msgstr ""
+msgstr "Regulārā izteiksme pakotņu nosaukumu atrašanai"
 
 msgid "A group of packages defining a role or use-case"
-msgstr ""
+msgstr "Pakotņu grupa, kas nosaka lomu vai lietojumu"
 
 msgid "A theming configuration file"
-msgstr ""
+msgstr "Motīva konfigurācijas datne"
 
 msgid "A metadata tag for a repository"
-msgstr ""
+msgstr "Repozitorija metadatu birka"
 
 msgid "What happens if you run 'zypper dup --from packman'?"
-msgstr ""
+msgstr "Kas notiek, ja izpilda „zypper dup --from packman”?"
 
 msgid "Only update the 'packman' repository metadata"
-msgstr ""
+msgstr "Tiek atjaunināti tikai „packman” repozitorija metadati"
 
 msgid "Remove all non-packman packages"
-msgstr ""
+msgstr "Tiek noņemtas visas pakotnes, kas nav no packman"
 
 msgid "Force upgrade of installed packages to versions from packman repository"
-msgstr ""
+msgstr "Instalētās pakotnes tiek piespiedu kārtā jauninātas uz packman repozitorija versijām"
 
 msgid "Create a backup before upgrade"
-msgstr ""
+msgstr "Pirms jaunināšanas tiek izveidots dublējums"
 
 msgid "Leap 16.0 improved repository management with CDN by default, RIS-managed repos, and fewer total repositories. How many distribution repos does Leap 16.0 include by default?"
-msgstr ""
+msgstr "Leap 16.0 ir uzlabota repozitoriju pārvaldība: pēc noklusējuma CDN, RIS pārvaldīti repozitoriji un mazāk repozitoriju kopumā. Cik distributīva repozitoriju Leap 16.0 ir pēc noklusējuma?"
 
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgid "Leap 16.0 uses RIS-managed repos now. How do you tweak repo settings without breaking things?"
-msgstr ""
+msgstr "Leap 16.0 tagad lieto RIS pārvaldītus repozitorijus. Kā mainīt repozitoriju iestatījumus, neko nesabojājot?"
 
 msgid "/etc/zypp/repos.d/ like the good old days"
-msgstr ""
+msgstr "/etc/zypp/repos.d/, kā vecajos labajos laikos"
 
 msgid "Don’t touch distribution .repo files, they will get overwritten! Use /etc/zypp/vars.d instead."
-msgstr ""
+msgstr "Neaiztieciet distributīva .repo datnes, tās tiks pārrakstītas! To vietā lietojiet /etc/zypp/vars.d."
 
 msgid "Run `zypper --edit-repo --force` — the official way."
-msgstr ""
+msgstr "Izpildiet `zypper --edit-repo --force` – oficiālais veids."
 
 msgid "Edit repoindex.xml manually and cross your fingers."
-msgstr ""
+msgstr "Pašrocīgi rediģējiet repoindex.xml un turiet īkšķus."
 
 msgid "What can users do at software.opensuse.org?"
-msgstr ""
+msgstr "Ko lietotāji var darīt vietnē software.opensuse.org?"
 
 msgid "Install packages with zypper via a single click in the browser."
-msgstr ""
+msgstr "Ar vienu klikšķi pārlūkā instalēt pakotnes ar zypper."
 
 msgid "Browse and install additional software, including packages from home projects."
-msgstr ""
+msgstr "Pārlūkot un instalēt papildu programmatūru, arī pakotnes no mājas projektiem."
 
 msgid "View screenshots and details of cool open source software."
-msgstr ""
+msgstr "Skatīt lieliskas atvērtā pirmkoda programmatūras ekrānattēlus un aprakstus."
 
 msgid "All of the above."
-msgstr ""
+msgstr "Viss iepriekš minētais."
 
 msgid "At what manpage section would you look for zypper docs?"
-msgstr ""
+msgstr "Kurā rokasgrāmatas (man) sadaļā meklēt zypper dokumentāciju?"
 
 msgid "What is yzpper?"
-msgstr ""
+msgstr "Kas ir yzpper?"
 
 msgid "Turkish translation of zypper"
-msgstr ""
+msgstr "zypper tulkojums turku valodā"
 
 msgid "Reverse (undo) the last zypper command"
-msgstr ""
+msgstr "Atsaukt (atcelt) pēdējo zypper komandu"
 
 msgid "Symlink to zypper, to avoid error on keyboard with swapped Y and Z key [german]"
-msgstr ""
+msgstr "Simboliskā saite uz zypper, lai nekļūdītos ar tastatūru, kurā Y un Z ir mainīti vietām [vācu]"
 
 msgid "The project name of next gen zypper"
-msgstr ""
+msgstr "Nākamās paaudzes zypper projekta nosaukums"
 
 msgid "This one is tricky! We all know zypper rm --clean deps but what happens if you run `zypper rm --clean-deps rm`?"
-msgstr ""
+msgstr "Šis ir āķīgs! Visi zinām zypper rm --clean deps, bet kas notiek, ja izpilda `zypper rm --clean-deps rm`?"
 
 msgid "You uninstall the `rm` command and all its leftover dependencies. Good luck removing files afterward!"
-msgstr ""
+msgstr "Tiek atinstalēta komanda `rm` un visas tās pārpalikušās atkarības. Lai veicas pēc tam dzēst datnes!"
 
 msgid "Only the `rm` command gets removed, dependencies stay put."
-msgstr ""
+msgstr "Tiek noņemta tikai komanda `rm`, atkarības paliek savā vietā."
 
 msgid "It cleans your system of the `rm` command but keeps a backup just in case."
-msgstr ""
+msgstr "Sistēma tiek attīrīta no komandas `rm`, bet drošības labad paliek dublējums."
 
 msgid "Nothing happens `rm` command belongs to coreutils."
-msgstr ""
+msgstr "Nekas nenotiek, komanda `rm` pieder coreutils."
 
 msgid "Start Quiz"
-msgstr ""
+msgstr "Sākt viktorīnu"
 
 msgid "Start"
-msgstr ""
+msgstr "Sākt"
 
 msgid "Back"
-msgstr ""
+msgstr "Atpakaļ"
 
 msgid "Submit"
-msgstr ""
+msgstr "Iesniegt"
 
 msgid "Next"
-msgstr ""
+msgstr "Tālāk"
 
 msgid "Quit"
-msgstr ""
+msgstr "Iziet"
 
 msgid "Submit and Quit"
-msgstr ""
+msgstr "Iesniegt un iziet"
 
 msgid "Time left"
-msgstr ""
+msgstr "Atlikušais laiks"
 
 msgid "Score"
-msgstr ""
+msgstr "Punkti"
 
 msgid "Final"
-msgstr ""
+msgstr "Gala rezultāts"
 
 msgid "Restart"
-msgstr ""
+msgstr "Sākt no jauna"
 
 msgid "Question"
-msgstr ""
+msgstr "Jautājums"
 
 msgid "Please enter a username to proceed."
-msgstr ""
+msgstr "Lai turpinātu, ievadiet lietotājvārdu."
 
 #, javascript-format
 msgid "Welcome, %s"
-msgstr ""
+msgstr "Laipni lūdzam, %s"
 
 msgid "Are you sure you want to quit and submit?"
-msgstr ""
+msgstr "Vai tiešām vēlaties iziet un iesniegt?"
 
 msgid "Username is too short."
-msgstr ""
+msgstr "Lietotājvārds ir pārāk īss."
 
 msgid "Sorry, this login is already taken."
-msgstr ""
+msgstr "Diemžēl šis lietotājvārds jau ir aizņemts."
 
 msgid "Points"
-msgstr ""
+msgstr "Punkti"
 
 msgid "Agility time!"
-msgstr ""
+msgstr "Veiklības laiks!"
 
 msgid "I'm ready"
-msgstr ""
+msgstr "Var sākt"
 
 msgid "Go!"
-msgstr ""
+msgstr "Aiziet!"
 
 msgid "Continue"
-msgstr ""
+msgstr "Turpināt"
 
 msgid "Round points"
-msgstr ""
+msgstr "Kārtas punkti"
 
 msgid "Too slow!"
-msgstr ""
+msgstr "Par lēnu!"
 
 msgid "Tap only the green Geekos"
-msgstr ""
+msgstr "Pieskarieties tikai zaļajiem Geeko"
 
 msgid "Green Geeko earns points, any other colour costs you. Be quick, they don't stay long!"
-msgstr ""
+msgstr "Zaļš Geeko dod punktus, jebkura cita krāsa tos atņem. Pasteidzieties, tie ilgi nepaliek!"
 
 msgid "Swipe away from Geeko"
-msgstr ""
+msgstr "Velciet prom no Geeko"
 
 msgid "Geeko spins around. Swipe in the opposite direction to where it is looking. Arrow keys work too."
-msgstr ""
+msgstr "Geeko griežas riņķī. Velciet pretēji virzienam, kurā tas skatās. Der arī bultiņu taustiņi."
 
 msgid "Fix the Geeko"
-msgstr ""
+msgstr "Salabojiet Geeko"
 
 msgid "Geeko fell apart! Tap two pieces to swap them until the logo is whole again. Faster means more points."
-msgstr ""
+msgstr "Geeko sabruka gabalos! Pieskarieties diviem gabaliņiem, lai tos samainītu vietām, līdz logotips atkal ir vesels. Jo ātrāk, jo vairāk punktu."
 
 msgid "Are you sure you want to quit? Your progress will not be saved."
-msgstr ""
+msgstr "Vai tiešām vēlaties iziet? Jūsu progress netiks saglabāts."
 
 msgid "Use a recognizable nickname, like ZypperJedi, or preferably your real name (NameSurname)."
-msgstr ""
+msgstr "Lietojiet atpazīstamu segvārdu, piemēram, ZypperJedi, vai, vēl labāk, savu īsto vārdu (VārdsUzvārds)."
 
 msgid "openSUSE Leap 16.1 Release Party"
-msgstr ""
+msgstr "openSUSE Leap 16.1 laidiena ballīte"
 
 msgid "Leap 16.1 is out! Test what you know about the release and come celebrate with us."
-msgstr ""
+msgstr "Leap 16.1 ir klāt! Pārbaudiet, ko zināt par laidienu, un nāciet svinēt kopā ar mums."
 
 msgid "When was openSUSE Leap 16.1 released?"
-msgstr ""
+msgstr "Kad iznāca openSUSE Leap 16.1?"
 
 msgid "Tuesday, November 3rd 2026"
-msgstr ""
+msgstr "Otrdien, 2026. gada 3. novembrī"
 
 msgid "Friday, November 13th 2026"
-msgstr ""
+msgstr "Piektdien, 2026. gada 13. novembrī"
 
 msgid "April 1st 2026"
-msgstr ""
+msgstr "2026. gada 1. aprīlī"
 
 msgid "Not yet, still in Factory"
-msgstr ""
+msgstr "Vēl nav, joprojām ir Factory"
 
 msgid "Where can I download Leap 16.1 images?"
-msgstr ""
+msgstr "Kur var lejupielādēt Leap 16.1 tēlus?"
 
 msgid "get.opensuse.org"
-msgstr ""
+msgstr "get.opensuse.org"
 
 msgid "download.windows.com"
-msgstr ""
+msgstr "download.windows.com"
 
 msgid "A random torrent from a forum signature"
-msgstr ""
+msgstr "Nejaušs torents no kāda foruma paraksta"
 
 msgid "You have to order DVDs by mail"
-msgstr ""
+msgstr "Jāpasūta DVD pa pastu"
 
 msgid "Why doesn't Leap 16.1 ship the newest GNOME?"
-msgstr ""
+msgstr "Kāpēc Leap 16.1 nav jaunākā GNOME?"
 
 msgid "Leap follows SLES: new GNOME every 2nd release, next in 16.2"
-msgstr ""
+msgstr "Leap seko SLES: jauns GNOME katrā 2. laidienā, nākamais būs 16.2"
 
 msgid "GNOME was dropped, Leap now ships only KDE"
-msgstr ""
+msgstr "GNOME ir izmests, Leap tagad ir tikai KDE"
 
 msgid "The new GNOME didn't fit on the DVD"
-msgstr ""
+msgstr "Jaunais GNOME neietilpa DVD"
 
 msgid "The newest GNOME is available only as a Flatpak"
-msgstr ""
+msgstr "Jaunākais GNOME pieejams tikai kā Flatpak"
 
 msgid "Liked Leap Micro? What do you use with 16.1?"
-msgstr ""
+msgstr "Vai patika Leap Micro? Ko lietot versijā 16.1?"
 
 msgid "Leap 16.1 Immutable images in Alternative Downloads"
-msgstr ""
+msgstr "Leap 16.1 Immutable tēlus sadaļā „Citas lejupielādes”"
 
 msgid "Leap Micro 16.1 from its own website"
-msgstr ""
+msgstr "Leap Micro 16.1 no tā vietnes"
 
 msgid "Leap Nano, its renamed successor"
-msgstr ""
+msgstr "Leap Nano, pārdēvēto pēcteci"
 
 msgid "Nothing, Micro fans must switch distro"
-msgstr ""
+msgstr "Neko, Micro cienītājiem jāmaina distributīvs"
 
 msgid "How do you install Leap 16.1 as immutable?"
-msgstr ""
+msgstr "Kā instalēt Leap 16.1 kā nemaināmu sistēmu?"
 
 msgid "Pick Immutable mode in the Agama installer"
-msgstr ""
+msgstr "Agama instalētājā izvēlēties nemaināmo režīmu"
 
 msgid "Install standard Leap, then run chattr +i /"
-msgstr ""
+msgstr "Instalēt standarta Leap un izpildīt chattr +i /"
 
 msgid "Only by recompiling the kernel"
-msgstr ""
+msgstr "Tikai pārkompilējot kodolu"
 
 msgid "You can't, Leap is standard only"
-msgstr ""
+msgstr "Nekā, Leap ir tikai standarta"
 
 msgid "What's special about the 16.1 parties?"
-msgstr ""
+msgstr "Ar ko 16.1 ballītes ir īpašas?"
 
 msgid "Most release parties ever"
-msgstr ""
+msgstr "Visvairāk laidiena ballīšu līdz šim"
 
 msgid "There are none"
-msgstr ""
+msgstr "To nav"
 
 msgid "They happen only on IRC"
-msgstr ""
+msgstr "Tās notiek tikai IRC"
 
 msgid "Entry requires a fresh zypper dup"
-msgstr ""
+msgstr "Lai ieietu, vajadzīgs svaigs zypper dup"
 
 msgid "How could you join a party on Sat, Nov 7th from home?"
-msgstr ""
+msgstr "Kā sestdien, 7. novembrī, varēja piedalīties ballītē no mājām?"
 
 msgid "At the virtual release party, online"
-msgstr ""
+msgstr "Virtuālajā laidiena ballītē tiešsaistē"
 
 msgid "By sending a fax to the openSUSE Board"
-msgstr ""
+msgstr "Nosūtot faksu openSUSE valdei"
 
 msgid "By filing a 'party' bug"
-msgstr ""
+msgstr "Reģistrējot kļūdu „party”"
 
 msgid "You couldn't, parties are only in person"
-msgstr ""
+msgstr "Nekā, ballītes notiek tikai klātienē"
 
 msgid "When do the Wed, Nov 11th SUSE office parties start?"
-msgstr ""
+msgstr "Cikos sākas ballītes SUSE birojos trešdien, 11. novembrī?"
 
 msgid "Prague at 18:30, Nuremberg at 16:00"
-msgstr ""
+msgstr "Prāgā 18:30, Nirnbergā 16:00"
 
 msgid "Prague at 16:00, Nuremberg at 18:30"
-msgstr ""
+msgstr "Prāgā 16:00, Nirnbergā 18:30"
 
 msgid "Both at 16:01, after the build"
-msgstr ""
+msgstr "Abās 16:01, pēc būvējuma"
 
 msgid "Both at midnight UTC"
-msgstr ""
+msgstr "Abās pusnaktī pēc UTC"
 
 msgid "Which Czech sites advertised the parties?"
-msgstr ""
+msgstr "Kuras čehu vietnes reklamēja ballītes?"
 
 msgid "root.cz, abclinuxu.cz, linuxexpres.cz"
-msgstr ""
+msgstr "root.cz, abclinuxu.cz, linuxexpres.cz"
 
 msgid "idnes.cz, lide.cz, emimino.cz"
-msgstr ""
+msgstr "idnes.cz, lide.cz, emimino.cz"
 
 msgid "Only emimino.cz, in the baby forum"
-msgstr ""
+msgstr "Tikai emimino.cz, mazuļu forumā"
 
 msgid "Only lide.cz, in the dating chat"
-msgstr ""
+msgstr "Tikai lide.cz, iepazīšanās tērzētavā"
 
 msgid "Besides Czechia and Germany, where are parties Nov 7th–14th?"
-msgstr ""
+msgstr "Kur vēl bez Čehijas un Vācijas ir ballītes 7.–14. novembrī?"
 
 msgid "Where can you find all parties and public events?"
-msgstr ""
+msgstr "Kur atrast visas ballītes un publiskos pasākumus?"
 
 msgid "calendar.opensuse.org"
-msgstr ""
+msgstr "calendar.opensuse.org"
 
 msgid "On a flyer in the SUSE office kitchen"
-msgstr ""
+msgstr "Skrejlapā SUSE biroja virtuvē"
 
 msgid "Nowhere, ask on IRC and hope"
-msgstr ""
+msgstr "Nekur, jautāt IRC un cerēt"
 
 msgid "In the zypper changelog"
-msgstr ""
+msgstr "zypper izmaiņu žurnālā"
 
 msgid "Indonesia and India, thanks to active communities"
-msgstr ""
+msgstr "Indonēzijā un Indijā, pateicoties aktīvajām kopienām"
 
 msgid "Antarctica and Atlantis, thanks to penguin users"
-msgstr ""
+msgstr "Antarktīdā un Atlantīdā, pateicoties pingvīnu lietotājiem"
 
 msgid "Vatican City and Monaco, by royal decree"
-msgstr ""
+msgstr "Vatikānā un Monako, pēc karaliska dekrēta"
 
 msgid "Nowhere else, no other communities exist"
-msgstr ""
+msgstr "Nekur citur, citu kopienu nav"
